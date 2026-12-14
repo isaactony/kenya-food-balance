@@ -46,7 +46,8 @@ lists the same hashes.
 - 32 tests fail the build if any check fails without an explanation, if a row appears twice, if a source file is
   missing or if a ratio falls outside its range.
 - `metabase/` defines six dashboards as YAML and deploys them through the Metabase API.
-- `powerbi/build_workbook.py` writes the tables behind the Power BI report into one Excel workbook.
+- `powerbi/build_workbook.py` writes the tables behind the Power BI report into one Excel workbook. Power BI reads
+  it from this repository's raw URL, and screenshots of the report's three pages are in `docs/images/powerbi/`.
 - `analysis/charts.py` draws the article's charts and `analysis/export_csv.py` writes its download files.
 
 ## Running it

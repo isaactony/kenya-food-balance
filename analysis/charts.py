@@ -183,7 +183,7 @@ def wheat(out):
 def rice(out):
     production_vs_imports(out, "Rice and products", "rice",
                           "Rice imports tripled as Kenyans ate more of it",
-                          "Rice (milled equivalent), thousand tonnes a year, with import dependency above each bar")
+                          "Rice (paddy equivalent, as FAO holds it in the balance sheets), thousand tonnes a year, with import dependency above each bar")
 
 
 def oils(out):
