@@ -1,0 +1,22 @@
+version: 2
+
+models:
+  - name: stg_fao__food_balances
+    data_tests:
+      - unique_combination: {columns: [area_code, item_code, element_code, year]}
+      - row_count_at_least: {minimum: 200000}
+  - name: stg_fao__population
+    data_tests:
+      - unique_combination: {columns: [area_code, element, year]}
+  - name: stg_fao__food_security
+    data_tests:
+      - unique_combination: {columns: [area_code, item_code, element, period_label]}
+  - name: stg_fao__consumer_prices
+    data_tests:
+      - unique_combination: {columns: [area_code, item, month]}
+  - name: stg_fao__documents
+    data_tests:
+      - row_count_at_least: {minimum: 5}
+    columns:
+      - name: sha256
+        data_tests: [unique, not_null]

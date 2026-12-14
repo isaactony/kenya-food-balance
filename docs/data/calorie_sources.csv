@@ -1,0 +1,1561 @@
+area,year,group_name,kcal_per_person,imported_kcal_low,imported_kcal_high,protein_g_per_person
+Africa,2010,Everything else,150.95,10.89,10.89,3.06
+Africa,2010,Fruit and vegetables,135.63,4.68,4.68,3.68
+Africa,2010,Maize,386.24,74.64,74.64,8.31
+Africa,2010,Meat and fish,109.95,15.94,15.94,11.54
+Africa,2010,Milk and dairy,74.81,16.46,16.46,3.55
+Africa,2010,Oilseeds and nuts,68.54,5.90,5.90,2.79
+Africa,2010,Other cereals,235.58,11.94,11.94,6.91
+Africa,2010,Pulses,98.08,8.33,8.33,6.91
+Africa,2010,Rice,222.34,84.22,84.22,4.63
+Africa,2010,Roots and tubers,335.22,1.42,1.42,3.28
+Africa,2010,Sugar,150.07,81.70,81.70,0.08
+Africa,2010,Vegetable oils,228.47,135.51,146.54,0.00
+Africa,2010,Wheat,358.62,246.54,246.54,11.34
+Africa,2011,Everything else,152.50,10.24,10.24,3.12
+Africa,2011,Fruit and vegetables,135.02,5.10,5.10,3.60
+Africa,2011,Maize,393.59,95.19,95.19,8.47
+Africa,2011,Meat and fish,111.04,17.52,17.52,11.70
+Africa,2011,Milk and dairy,74.23,18.81,18.81,3.49
+Africa,2011,Oilseeds and nuts,70.90,5.58,5.58,2.88
+Africa,2011,Other cereals,217.33,9.63,9.63,6.38
+Africa,2011,Pulses,98.18,8.29,8.29,6.90
+Africa,2011,Rice,228.91,91.51,91.51,4.77
+Africa,2011,Roots and tubers,337.69,1.35,1.35,3.27
+Africa,2011,Sugar,149.52,86.99,86.99,0.07
+Africa,2011,Vegetable oils,226.55,132.95,141.97,0.00
+Africa,2011,Wheat,360.18,238.17,238.17,11.38
+Africa,2012,Everything else,151.51,10.00,10.00,3.08
+Africa,2012,Fruit and vegetables,134.72,5.82,5.82,3.65
+Africa,2012,Maize,380.20,84.89,84.89,8.17
+Africa,2012,Meat and fish,111.94,17.33,17.33,11.74
+Africa,2012,Milk and dairy,79.24,18.48,18.48,3.81
+Africa,2012,Oilseeds and nuts,70.30,6.20,6.20,2.84
+Africa,2012,Other cereals,237.00,12.19,12.19,6.94
+Africa,2012,Pulses,103.10,6.31,6.31,7.26
+Africa,2012,Rice,225.47,94.46,94.46,4.70
+Africa,2012,Roots and tubers,324.16,1.51,1.51,3.15
+Africa,2012,Sugar,157.57,91.43,91.43,0.07
+Africa,2012,Vegetable oils,224.72,125.78,134.63,0.00
+Africa,2012,Wheat,358.62,238.33,238.33,11.33
+Africa,2013,Everything else,151.73,9.91,9.91,3.11
+Africa,2013,Fruit and vegetables,134.01,5.88,5.88,3.60
+Africa,2013,Maize,383.14,91.51,91.51,8.26
+Africa,2013,Meat and fish,113.64,17.73,17.73,11.94
+Africa,2013,Milk and dairy,75.04,17.63,17.63,3.62
+Africa,2013,Oilseeds and nuts,66.02,6.65,6.65,2.69
+Africa,2013,Other cereals,244.90,12.16,12.16,7.20
+Africa,2013,Pulses,100.99,6.27,6.27,7.12
+Africa,2013,Rice,223.61,97.12,97.12,4.66
+Africa,2013,Roots and tubers,321.40,1.53,1.53,3.13
+Africa,2013,Sugar,159.21,97.34,97.34,0.08
+Africa,2013,Vegetable oils,228.35,131.12,141.87,0.00
+Africa,2013,Wheat,357.14,227.55,227.55,11.29
+Africa,2014,Everything else,148.69,12.53,12.53,3.00
+Africa,2014,Fruit and vegetables,138.07,6.02,6.02,3.70
+Africa,2014,Maize,378.80,91.24,91.24,8.18
+Africa,2014,Meat and fish,117.08,19.95,19.95,12.30
+Africa,2014,Milk and dairy,75.11,19.60,19.60,3.59
+Africa,2014,Oilseeds and nuts,72.72,5.69,5.69,2.99
+Africa,2014,Other cereals,244.65,12.01,12.01,7.20
+Africa,2014,Pulses,96.59,7.77,7.77,6.78
+Africa,2014,Rice,218.89,93.93,93.93,4.56
+Africa,2014,Roots and tubers,334.42,2.07,2.07,3.21
+Africa,2014,Sugar,160.12,97.57,97.57,0.08
+Africa,2014,Vegetable oils,222.65,133.51,140.01,0.00
+Africa,2014,Wheat,363.76,254.28,254.28,11.49
+Africa,2015,Everything else,150.34,11.72,11.72,3.04
+Africa,2015,Fruit and vegetables,138.19,6.16,6.16,3.71
+Africa,2015,Maize,376.28,96.55,96.55,8.12
+Africa,2015,Meat and fish,115.67,19.13,19.13,12.12
+Africa,2015,Milk and dairy,72.82,18.59,18.59,3.53
+Africa,2015,Oilseeds and nuts,70.07,5.14,5.14,2.88
+Africa,2015,Other cereals,244.67,12.79,12.79,7.21
+Africa,2015,Pulses,98.36,8.24,8.24,6.89
+Africa,2015,Rice,225.42,94.02,94.02,4.71
+Africa,2015,Roots and tubers,326.05,1.98,1.98,3.13
+Africa,2015,Sugar,161.06,97.66,97.66,0.08
+Africa,2015,Vegetable oils,226.60,131.95,139.84,0.00
+Africa,2015,Wheat,360.94,234.96,234.96,11.40
+Africa,2016,Everything else,148.90,10.40,10.40,3.05
+Africa,2016,Fruit and vegetables,132.92,5.75,5.75,3.60
+Africa,2016,Maize,375.34,104.80,104.80,8.10
+Africa,2016,Meat and fish,112.18,17.76,17.76,11.74
+Africa,2016,Milk and dairy,72.58,17.70,17.70,3.53
+Africa,2016,Oilseeds and nuts,75.14,6.18,6.18,3.13
+Africa,2016,Other cereals,245.63,16.37,16.37,7.23
+Africa,2016,Pulses,94.76,7.39,7.39,6.67
+Africa,2016,Rice,224.36,89.68,89.68,4.69
+Africa,2016,Roots and tubers,324.77,2.03,2.03,3.08
+Africa,2016,Sugar,158.75,101.45,101.45,0.07
+Africa,2016,Vegetable oils,226.36,133.19,140.47,0.00
+Africa,2016,Wheat,360.51,261.74,261.74,11.40
+Africa,2017,Everything else,149.73,11.74,11.74,3.07
+Africa,2017,Fruit and vegetables,134.36,5.25,5.25,3.62
+Africa,2017,Maize,382.39,92.75,92.75,8.25
+Africa,2017,Meat and fish,112.26,17.86,17.86,11.79
+Africa,2017,Milk and dairy,70.62,17.32,17.32,3.46
+Africa,2017,Oilseeds and nuts,78.92,6.48,6.48,3.32
+Africa,2017,Other cereals,237.77,12.83,12.83,7.02
+Africa,2017,Pulses,97.99,8.13,8.13,6.89
+Africa,2017,Rice,229.02,99.90,99.90,4.79
+Africa,2017,Roots and tubers,323.58,1.89,1.89,3.10
+Africa,2017,Sugar,160.47,106.75,106.75,0.06
+Africa,2017,Vegetable oils,230.89,140.98,150.06,0.00
+Africa,2017,Wheat,360.10,249.85,249.85,11.39
+Africa,2018,Everything else,149.15,12.32,12.32,3.07
+Africa,2018,Fruit and vegetables,139.17,5.11,5.11,3.71
+Africa,2018,Maize,375.09,87.77,87.77,8.09
+Africa,2018,Meat and fish,113.02,19.07,19.07,11.92
+Africa,2018,Milk and dairy,69.74,17.43,17.43,3.42
+Africa,2018,Oilseeds and nuts,76.31,5.71,5.71,3.20
+Africa,2018,Other cereals,244.96,13.31,13.31,7.23
+Africa,2018,Pulses,96.27,7.41,7.41,6.78
+Africa,2018,Rice,226.11,99.19,99.19,4.73
+Africa,2018,Roots and tubers,331.50,2.08,2.08,3.16
+Africa,2018,Sugar,159.64,105.13,105.13,0.06
+Africa,2018,Vegetable oils,232.56,133.91,143.57,0.00
+Africa,2018,Wheat,360.93,239.60,239.60,11.42
+Africa,2019,Everything else,148.97,12.36,12.36,3.05
+Africa,2019,Fruit and vegetables,143.86,5.82,5.82,3.78
+Africa,2019,Maize,363.11,87.84,87.84,7.79
+Africa,2019,Meat and fish,113.54,18.03,18.03,11.89
+Africa,2019,Milk and dairy,72.74,18.41,18.41,3.60
+Africa,2019,Oilseeds and nuts,71.95,7.60,7.60,2.94
+Africa,2019,Other cereals,245.44,14.63,14.63,7.26
+Africa,2019,Pulses,95.23,7.24,7.24,6.70
+Africa,2019,Rice,229.37,98.25,98.25,4.79
+Africa,2019,Roots and tubers,336.64,2.15,2.15,3.18
+Africa,2019,Sugar,157.10,110.47,110.47,0.07
+Africa,2019,Vegetable oils,238.39,140.46,150.83,0.00
+Africa,2019,Wheat,358.42,247.28,247.28,11.29
+Africa,2020,Everything else,137.58,11.04,11.04,2.81
+Africa,2020,Fruit and vegetables,146.98,5.24,5.24,3.78
+Africa,2020,Maize,362.57,81.82,81.82,7.97
+Africa,2020,Meat and fish,113.66,17.00,17.00,11.84
+Africa,2020,Milk and dairy,75.62,18.74,18.74,3.74
+Africa,2020,Oilseeds and nuts,75.24,6.45,6.45,3.15
+Africa,2020,Other cereals,234.51,15.98,15.98,6.93
+Africa,2020,Pulses,98.29,8.61,8.61,6.92
+Africa,2020,Rice,225.27,98.01,98.01,4.65
+Africa,2020,Roots and tubers,355.23,1.95,1.95,3.31
+Africa,2020,Sugar,155.93,103.33,103.33,0.08
+Africa,2020,Vegetable oils,247.28,143.89,156.02,0.00
+Africa,2020,Wheat,359.10,256.56,256.56,11.30
+Africa,2021,Everything else,142.64,13.86,13.86,2.93
+Africa,2021,Fruit and vegetables,146.22,5.61,5.61,3.74
+Africa,2021,Maize,358.03,73.68,73.68,7.85
+Africa,2021,Meat and fish,113.60,16.35,16.35,11.86
+Africa,2021,Milk and dairy,74.77,18.65,18.65,3.69
+Africa,2021,Oilseeds and nuts,73.18,7.19,7.19,3.09
+Africa,2021,Other cereals,224.94,17.69,17.69,6.67
+Africa,2021,Pulses,99.69,7.72,7.72,7.00
+Africa,2021,Rice,231.48,105.68,105.68,4.78
+Africa,2021,Roots and tubers,356.76,2.11,2.11,3.32
+Africa,2021,Sugar,159.33,107.56,107.56,0.08
+Africa,2021,Vegetable oils,246.48,139.48,151.29,0.00
+Africa,2021,Wheat,361.17,239.83,239.83,11.39
+Africa,2022,Everything else,140.27,12.20,12.20,2.90
+Africa,2022,Fruit and vegetables,147.70,5.27,5.27,3.84
+Africa,2022,Maize,364.20,71.07,71.07,8.00
+Africa,2022,Meat and fish,111.72,15.94,15.94,11.61
+Africa,2022,Milk and dairy,74.37,21.01,21.01,3.69
+Africa,2022,Oilseeds and nuts,76.64,7.22,7.22,3.26
+Africa,2022,Other cereals,242.18,16.56,16.56,7.16
+Africa,2022,Pulses,99.98,8.26,8.26,7.01
+Africa,2022,Rice,233.13,102.87,102.87,4.82
+Africa,2022,Roots and tubers,355.82,2.41,2.41,3.33
+Africa,2022,Sugar,151.90,101.19,101.19,0.07
+Africa,2022,Vegetable oils,246.29,133.82,145.10,0.00
+Africa,2022,Wheat,344.72,236.19,236.19,10.88
+Africa,2023,Everything else,138.85,13.52,13.52,2.87
+Africa,2023,Fruit and vegetables,145.20,5.10,5.10,3.81
+Africa,2023,Maize,363.80,69.94,69.94,8.00
+Africa,2023,Meat and fish,111.41,15.15,15.15,11.59
+Africa,2023,Milk and dairy,72.04,16.73,16.73,3.56
+Africa,2023,Oilseeds and nuts,76.60,10.72,10.72,3.27
+Africa,2023,Other cereals,222.31,18.79,18.79,6.60
+Africa,2023,Pulses,99.41,8.56,8.56,6.97
+Africa,2023,Rice,244.83,100.80,100.80,5.06
+Africa,2023,Roots and tubers,363.73,1.87,1.87,3.39
+Africa,2023,Sugar,151.02,102.78,102.78,0.06
+Africa,2023,Vegetable oils,244.62,142.33,152.25,0.00
+Africa,2023,Wheat,334.84,231.94,231.94,10.57
+Africa,2024,Everything else,143.32,12.69,12.69,2.99
+Africa,2024,Fruit and vegetables,145.04,5.19,5.19,3.79
+Africa,2024,Maize,361.94,87.16,87.16,7.93
+Africa,2024,Meat and fish,113.32,16.23,16.23,11.79
+Africa,2024,Milk and dairy,74.60,21.62,21.62,3.69
+Africa,2024,Oilseeds and nuts,73.29,7.08,7.08,3.03
+Africa,2024,Other cereals,230.74,18.87,18.87,6.83
+Africa,2024,Pulses,97.84,8.62,8.62,6.87
+Africa,2024,Rice,240.58,98.16,98.16,4.97
+Africa,2024,Roots and tubers,361.19,2.41,2.41,3.38
+Africa,2024,Sugar,153.36,101.62,101.62,0.07
+Africa,2024,Vegetable oils,238.90,133.56,143.79,0.00
+Africa,2024,Wheat,333.55,241.83,241.83,10.52
+Eastern Africa,2010,Everything else,58.17,6.12,6.12,0.97
+Eastern Africa,2010,Fruit and vegetables,115.66,1.46,1.46,2.65
+Eastern Africa,2010,Maize,521.04,21.36,21.36,10.83
+Eastern Africa,2010,Meat and fish,81.22,2.08,2.08,7.61
+Eastern Africa,2010,Milk and dairy,86.17,2.53,2.53,4.06
+Eastern Africa,2010,Oilseeds and nuts,45.79,2.24,2.24,1.87
+Eastern Africa,2010,Other cereals,244.98,14.44,14.44,7.90
+Eastern Africa,2010,Pulses,142.90,5.38,5.38,10.03
+Eastern Africa,2010,Rice,148.85,30.91,30.91,3.13
+Eastern Africa,2010,Roots and tubers,281.15,0.85,0.85,2.95
+Eastern Africa,2010,Sugar,105.64,44.40,44.40,0.05
+Eastern Africa,2010,Vegetable oils,132.96,78.11,94.63,0.00
+Eastern Africa,2010,Wheat,218.89,146.04,146.04,6.84
+Eastern Africa,2011,Everything else,58.86,5.62,5.62,0.99
+Eastern Africa,2011,Fruit and vegetables,111.62,1.46,1.46,2.55
+Eastern Africa,2011,Maize,548.86,48.61,48.61,11.40
+Eastern Africa,2011,Meat and fish,81.48,2.42,2.42,7.66
+Eastern Africa,2011,Milk and dairy,81.15,2.93,2.93,3.83
+Eastern Africa,2011,Oilseeds and nuts,52.23,1.77,1.77,2.16
+Eastern Africa,2011,Other cereals,239.12,10.33,10.33,7.69
+Eastern Africa,2011,Pulses,149.57,5.54,5.54,10.48
+Eastern Africa,2011,Rice,150.57,38.43,38.43,3.16
+Eastern Africa,2011,Roots and tubers,275.90,1.09,1.09,2.87
+Eastern Africa,2011,Sugar,106.83,42.80,42.80,0.05
+Eastern Africa,2011,Vegetable oils,131.19,71.75,82.10,0.00
+Eastern Africa,2011,Wheat,212.34,151.01,151.01,6.63
+Eastern Africa,2012,Everything else,57.54,5.47,5.47,0.99
+Eastern Africa,2012,Fruit and vegetables,106.99,1.82,1.82,2.55
+Eastern Africa,2012,Maize,548.56,46.32,46.32,11.40
+Eastern Africa,2012,Meat and fish,80.33,2.55,2.55,7.58
+Eastern Africa,2012,Milk and dairy,83.40,3.43,3.43,3.94
+Eastern Africa,2012,Oilseeds and nuts,50.78,3.26,3.26,2.14
+Eastern Africa,2012,Other cereals,238.89,10.51,10.51,7.74
+Eastern Africa,2012,Pulses,158.57,4.23,4.23,11.16
+Eastern Africa,2012,Rice,157.35,47.42,47.42,3.30
+Eastern Africa,2012,Roots and tubers,276.31,1.21,1.21,2.89
+Eastern Africa,2012,Sugar,112.68,48.73,48.73,0.06
+Eastern Africa,2012,Vegetable oils,132.79,72.54,83.36,0.00
+Eastern Africa,2012,Wheat,213.71,136.89,136.89,6.68
+Eastern Africa,2013,Everything else,55.37,5.02,5.02,1.01
+Eastern Africa,2013,Fruit and vegetables,108.35,1.79,1.79,2.57
+Eastern Africa,2013,Maize,539.44,21.60,21.60,11.22
+Eastern Africa,2013,Meat and fish,80.52,2.47,2.47,7.61
+Eastern Africa,2013,Milk and dairy,80.30,3.41,3.41,3.80
+Eastern Africa,2013,Oilseeds and nuts,52.59,1.56,1.56,2.23
+Eastern Africa,2013,Other cereals,255.85,12.09,12.09,8.32
+Eastern Africa,2013,Pulses,158.62,3.47,3.47,11.15
+Eastern Africa,2013,Rice,156.94,53.97,53.97,3.29
+Eastern Africa,2013,Roots and tubers,271.47,1.55,1.55,2.81
+Eastern Africa,2013,Sugar,118.10,53.32,53.32,0.06
+Eastern Africa,2013,Vegetable oils,145.05,80.96,98.02,0.00
+Eastern Africa,2013,Wheat,205.80,120.64,120.64,6.44
+Eastern Africa,2014,Everything else,56.61,5.73,5.73,1.01
+Eastern Africa,2014,Fruit and vegetables,108.76,2.85,2.85,2.57
+Eastern Africa,2014,Maize,513.44,26.70,26.70,10.67
+Eastern Africa,2014,Meat and fish,80.63,3.05,3.05,7.68
+Eastern Africa,2014,Milk and dairy,76.18,4.10,4.10,3.60
+Eastern Africa,2014,Oilseeds and nuts,47.50,2.17,2.17,2.00
+Eastern Africa,2014,Other cereals,266.55,8.97,8.97,8.69
+Eastern Africa,2014,Pulses,147.66,3.73,3.73,10.34
+Eastern Africa,2014,Rice,172.12,63.33,63.33,3.61
+Eastern Africa,2014,Roots and tubers,277.29,1.96,1.96,2.84
+Eastern Africa,2014,Sugar,125.78,60.04,60.04,0.05
+Eastern Africa,2014,Vegetable oils,138.72,86.21,96.71,0.00
+Eastern Africa,2014,Wheat,229.38,142.49,142.49,7.17
+Eastern Africa,2015,Everything else,58.81,6.53,6.53,1.10
+Eastern Africa,2015,Fruit and vegetables,105.23,2.93,2.93,2.51
+Eastern Africa,2015,Maize,509.23,34.50,34.50,10.57
+Eastern Africa,2015,Meat and fish,82.01,3.34,3.34,7.80
+Eastern Africa,2015,Milk and dairy,75.01,4.27,4.27,3.55
+Eastern Africa,2015,Oilseeds and nuts,48.07,1.59,1.59,2.07
+Eastern Africa,2015,Other cereals,264.55,11.66,11.66,8.64
+Eastern Africa,2015,Pulses,154.98,6.77,6.77,10.84
+Eastern Africa,2015,Rice,174.16,72.16,72.16,3.65
+Eastern Africa,2015,Roots and tubers,262.51,2.41,2.41,2.65
+Eastern Africa,2015,Sugar,129.52,63.72,63.72,0.05
+Eastern Africa,2015,Vegetable oils,155.03,97.52,110.32,0.00
+Eastern Africa,2015,Wheat,231.86,142.35,142.35,7.26
+Eastern Africa,2016,Everything else,56.66,5.42,5.42,1.09
+Eastern Africa,2016,Fruit and vegetables,98.85,2.57,2.57,2.48
+Eastern Africa,2016,Maize,507.74,41.15,41.15,10.54
+Eastern Africa,2016,Meat and fish,81.37,3.33,3.33,7.73
+Eastern Africa,2016,Milk and dairy,75.67,4.19,4.19,3.57
+Eastern Africa,2016,Oilseeds and nuts,46.57,1.81,1.81,1.94
+Eastern Africa,2016,Other cereals,259.99,13.18,13.18,8.49
+Eastern Africa,2016,Pulses,148.00,7.53,7.53,10.39
+Eastern Africa,2016,Rice,176.02,69.02,69.02,3.69
+Eastern Africa,2016,Roots and tubers,256.43,2.69,2.69,2.55
+Eastern Africa,2016,Sugar,128.09,67.87,67.87,0.05
+Eastern Africa,2016,Vegetable oils,146.86,92.56,104.16,0.00
+Eastern Africa,2016,Wheat,233.03,151.93,151.93,7.30
+Eastern Africa,2017,Everything else,56.22,6.16,6.16,1.10
+Eastern Africa,2017,Fruit and vegetables,102.79,2.57,2.57,2.60
+Eastern Africa,2017,Maize,520.34,39.80,39.80,10.80
+Eastern Africa,2017,Meat and fish,81.25,3.35,3.35,7.73
+Eastern Africa,2017,Milk and dairy,72.29,5.42,5.42,3.43
+Eastern Africa,2017,Oilseeds and nuts,48.71,2.97,2.97,2.06
+Eastern Africa,2017,Other cereals,259.18,14.87,14.87,8.48
+Eastern Africa,2017,Pulses,150.08,9.12,9.12,10.54
+Eastern Africa,2017,Rice,179.88,80.51,80.51,3.76
+Eastern Africa,2017,Roots and tubers,258.85,2.53,2.53,2.61
+Eastern Africa,2017,Sugar,128.46,74.04,74.04,0.05
+Eastern Africa,2017,Vegetable oils,163.11,103.17,120.10,0.00
+Eastern Africa,2017,Wheat,232.70,149.43,149.43,7.29
+Eastern Africa,2018,Everything else,59.20,5.93,5.93,1.15
+Eastern Africa,2018,Fruit and vegetables,115.75,2.48,2.48,2.78
+Eastern Africa,2018,Maize,515.98,21.09,21.09,10.71
+Eastern Africa,2018,Meat and fish,80.11,3.22,3.22,7.67
+Eastern Africa,2018,Milk and dairy,75.11,5.16,5.16,3.54
+Eastern Africa,2018,Oilseeds and nuts,45.96,2.20,2.20,2.02
+Eastern Africa,2018,Other cereals,252.33,11.20,11.20,8.30
+Eastern Africa,2018,Pulses,141.14,7.99,7.99,9.91
+Eastern Africa,2018,Rice,188.37,74.83,74.83,3.93
+Eastern Africa,2018,Roots and tubers,274.53,2.89,2.89,2.76
+Eastern Africa,2018,Sugar,133.68,79.03,79.03,0.05
+Eastern Africa,2018,Vegetable oils,160.47,103.47,121.02,0.00
+Eastern Africa,2018,Wheat,229.82,137.27,137.27,7.20
+Eastern Africa,2019,Everything else,57.03,5.79,5.79,1.11
+Eastern Africa,2019,Fruit and vegetables,124.88,2.98,2.98,2.83
+Eastern Africa,2019,Maize,488.32,27.43,27.43,10.13
+Eastern Africa,2019,Meat and fish,79.63,2.97,2.97,7.65
+Eastern Africa,2019,Milk and dairy,83.23,4.41,4.41,3.93
+Eastern Africa,2019,Oilseeds and nuts,42.47,2.38,2.38,1.74
+Eastern Africa,2019,Other cereals,278.45,12.22,12.22,9.07
+Eastern Africa,2019,Pulses,132.53,7.36,7.36,9.33
+Eastern Africa,2019,Rice,175.77,73.42,73.42,3.67
+Eastern Africa,2019,Roots and tubers,283.16,2.90,2.90,2.75
+Eastern Africa,2019,Sugar,125.51,76.25,76.25,0.05
+Eastern Africa,2019,Vegetable oils,160.29,98.34,116.85,0.00
+Eastern Africa,2019,Wheat,232.07,137.25,137.25,7.25
+Eastern Africa,2020,Everything else,59.62,7.07,7.07,1.21
+Eastern Africa,2020,Fruit and vegetables,136.44,2.45,2.45,2.95
+Eastern Africa,2020,Maize,498.56,36.58,36.58,10.35
+Eastern Africa,2020,Meat and fish,82.49,3.16,3.16,7.87
+Eastern Africa,2020,Milk and dairy,89.82,4.61,4.61,4.24
+Eastern Africa,2020,Oilseeds and nuts,46.85,2.94,2.94,1.95
+Eastern Africa,2020,Other cereals,259.51,13.79,13.79,8.48
+Eastern Africa,2020,Pulses,140.44,10.38,10.38,9.88
+Eastern Africa,2020,Rice,186.37,94.92,94.92,3.88
+Eastern Africa,2020,Roots and tubers,279.10,3.07,3.07,2.77
+Eastern Africa,2020,Sugar,136.61,80.09,80.09,0.06
+Eastern Africa,2020,Vegetable oils,184.99,117.48,142.09,0.01
+Eastern Africa,2020,Wheat,222.93,126.52,126.52,6.96
+Eastern Africa,2021,Everything else,59.86,7.65,7.65,1.18
+Eastern Africa,2021,Fruit and vegetables,130.30,2.52,2.52,2.86
+Eastern Africa,2021,Maize,492.71,27.13,27.13,10.23
+Eastern Africa,2021,Meat and fish,81.52,3.55,3.55,7.82
+Eastern Africa,2021,Milk and dairy,88.20,4.68,4.68,4.15
+Eastern Africa,2021,Oilseeds and nuts,44.10,2.68,2.68,1.84
+Eastern Africa,2021,Other cereals,252.62,21.36,21.36,8.30
+Eastern Africa,2021,Pulses,138.47,9.39,9.39,9.74
+Eastern Africa,2021,Rice,199.16,105.44,105.44,4.15
+Eastern Africa,2021,Roots and tubers,265.09,3.27,3.27,2.60
+Eastern Africa,2021,Sugar,142.92,88.52,88.52,0.06
+Eastern Africa,2021,Vegetable oils,190.82,128.13,150.28,0.01
+Eastern Africa,2021,Wheat,233.32,140.18,140.18,7.29
+Eastern Africa,2022,Everything else,55.23,6.98,6.98,1.08
+Eastern Africa,2022,Fruit and vegetables,137.53,2.47,2.47,3.17
+Eastern Africa,2022,Maize,507.45,28.35,28.35,10.54
+Eastern Africa,2022,Meat and fish,82.47,3.78,3.78,7.85
+Eastern Africa,2022,Milk and dairy,89.01,4.85,4.85,4.19
+Eastern Africa,2022,Oilseeds and nuts,53.11,3.28,3.28,2.14
+Eastern Africa,2022,Other cereals,255.79,20.53,20.53,8.41
+Eastern Africa,2022,Pulses,144.44,11.00,11.00,10.14
+Eastern Africa,2022,Rice,206.68,99.78,99.78,4.31
+Eastern Africa,2022,Roots and tubers,273.46,3.41,3.41,2.68
+Eastern Africa,2022,Sugar,141.24,85.93,85.93,0.06
+Eastern Africa,2022,Vegetable oils,182.18,120.20,139.77,0.00
+Eastern Africa,2022,Wheat,219.47,119.54,119.54,6.86
+Eastern Africa,2023,Everything else,56.60,6.75,6.75,1.10
+Eastern Africa,2023,Fruit and vegetables,132.52,2.69,2.69,3.02
+Eastern Africa,2023,Maize,513.30,24.53,24.53,10.65
+Eastern Africa,2023,Meat and fish,85.81,3.47,3.47,8.13
+Eastern Africa,2023,Milk and dairy,90.00,5.67,5.67,4.24
+Eastern Africa,2023,Oilseeds and nuts,45.97,3.45,3.45,1.79
+Eastern Africa,2023,Other cereals,262.73,13.68,13.68,8.62
+Eastern Africa,2023,Pulses,142.86,9.95,9.95,10.04
+Eastern Africa,2023,Rice,207.82,95.63,95.63,4.33
+Eastern Africa,2023,Roots and tubers,283.54,2.33,2.33,2.71
+Eastern Africa,2023,Sugar,134.11,81.35,81.35,0.05
+Eastern Africa,2023,Vegetable oils,178.41,122.54,139.24,0.00
+Eastern Africa,2023,Wheat,222.31,128.59,128.59,6.96
+Eastern Africa,2024,Everything else,57.38,6.05,6.05,1.21
+Eastern Africa,2024,Fruit and vegetables,131.57,2.12,2.12,2.96
+Eastern Africa,2024,Maize,508.89,45.97,45.97,10.57
+Eastern Africa,2024,Meat and fish,87.63,3.51,3.51,8.26
+Eastern Africa,2024,Milk and dairy,97.25,4.65,4.65,4.53
+Eastern Africa,2024,Oilseeds and nuts,46.32,3.05,3.05,1.79
+Eastern Africa,2024,Other cereals,260.15,14.49,14.49,8.49
+Eastern Africa,2024,Pulses,134.61,5.18,5.18,9.48
+Eastern Africa,2024,Rice,196.28,80.56,80.56,4.10
+Eastern Africa,2024,Roots and tubers,272.71,3.81,3.81,2.68
+Eastern Africa,2024,Sugar,140.52,65.11,65.11,0.06
+Eastern Africa,2024,Vegetable oils,183.78,124.61,141.99,0.00
+Eastern Africa,2024,Wheat,224.63,132.91,132.91,7.03
+Ethiopia,2010,Everything else,56.09,3.32,3.32,1.56
+Ethiopia,2010,Fruit and vegetables,25.64,0.31,0.31,1.02
+Ethiopia,2010,Maize,453.41,2.65,2.65,9.38
+Ethiopia,2010,Meat and fish,47.18,0.02,0.02,4.35
+Ethiopia,2010,Milk and dairy,90.76,0.59,0.59,4.21
+Ethiopia,2010,Oilseeds and nuts,16.86,0.53,0.53,0.63
+Ethiopia,2010,Other cereals,725.12,21.48,21.48,24.17
+Ethiopia,2010,Pulses,186.26,7.07,7.07,13.56
+Ethiopia,2010,Rice,13.80,5.99,5.99,0.28
+Ethiopia,2010,Roots and tubers,53.55,0.00,0.00,0.83
+Ethiopia,2010,Sugar,38.56,19.77,19.77,0.00
+Ethiopia,2010,Vegetable oils,51.22,38.24,48.12,0.00
+Ethiopia,2010,Wheat,409.10,155.56,155.56,12.92
+Ethiopia,2011,Everything else,59.28,2.00,2.00,1.65
+Ethiopia,2011,Fruit and vegetables,27.25,0.26,0.26,1.05
+Ethiopia,2011,Maize,491.78,2.38,2.38,10.17
+Ethiopia,2011,Meat and fish,42.00,0.02,0.02,3.91
+Ethiopia,2011,Milk and dairy,72.22,0.24,0.24,3.35
+Ethiopia,2011,Oilseeds and nuts,20.97,0.61,0.61,0.86
+Ethiopia,2011,Other cereals,699.52,5.98,5.98,23.30
+Ethiopia,2011,Pulses,190.78,5.63,5.63,13.91
+Ethiopia,2011,Rice,15.27,8.41,8.41,0.31
+Ethiopia,2011,Roots and tubers,55.42,0.00,0.00,0.86
+Ethiopia,2011,Sugar,40.30,26.91,26.91,0.00
+Ethiopia,2011,Vegetable oils,63.58,43.11,53.15,0.00
+Ethiopia,2011,Wheat,403.82,151.44,151.44,12.76
+Ethiopia,2012,Everything else,58.22,1.63,1.63,1.64
+Ethiopia,2012,Fruit and vegetables,27.82,0.40,0.40,1.17
+Ethiopia,2012,Maize,489.99,0.66,0.66,10.13
+Ethiopia,2012,Meat and fish,36.19,0.03,0.03,3.41
+Ethiopia,2012,Milk and dairy,79.57,0.25,0.25,3.69
+Ethiopia,2012,Oilseeds and nuts,23.25,0.59,0.59,1.12
+Ethiopia,2012,Other cereals,714.18,5.59,5.59,23.87
+Ethiopia,2012,Pulses,216.34,1.87,1.87,15.86
+Ethiopia,2012,Rice,15.76,8.25,8.25,0.32
+Ethiopia,2012,Roots and tubers,57.54,0.00,0.00,0.89
+Ethiopia,2012,Sugar,44.97,31.95,31.95,0.00
+Ethiopia,2012,Vegetable oils,68.24,47.08,58.33,0.00
+Ethiopia,2012,Wheat,402.25,95.82,95.82,12.70
+Ethiopia,2013,Everything else,59.34,1.53,1.53,1.75
+Ethiopia,2013,Fruit and vegetables,24.93,0.38,0.38,1.03
+Ethiopia,2013,Maize,485.13,0.55,0.55,10.03
+Ethiopia,2013,Meat and fish,38.13,0.04,0.04,3.58
+Ethiopia,2013,Milk and dairy,71.69,0.25,0.25,3.33
+Ethiopia,2013,Oilseeds and nuts,20.78,0.57,0.57,0.99
+Ethiopia,2013,Other cereals,775.18,8.14,8.14,25.99
+Ethiopia,2013,Pulses,220.02,1.65,1.65,16.07
+Ethiopia,2013,Rice,16.87,10.00,10.00,0.34
+Ethiopia,2013,Roots and tubers,69.89,0.01,0.01,1.06
+Ethiopia,2013,Sugar,43.42,21.80,21.80,0.00
+Ethiopia,2013,Vegetable oils,74.31,54.67,66.15,0.00
+Ethiopia,2013,Wheat,392.43,73.24,73.24,12.40
+Ethiopia,2014,Everything else,58.46,2.34,2.34,1.74
+Ethiopia,2014,Fruit and vegetables,24.98,0.53,0.53,0.90
+Ethiopia,2014,Maize,439.40,0.34,0.34,9.09
+Ethiopia,2014,Meat and fish,39.57,0.10,0.10,3.73
+Ethiopia,2014,Milk and dairy,66.99,0.55,0.55,3.10
+Ethiopia,2014,Oilseeds and nuts,19.60,0.49,0.49,0.83
+Ethiopia,2014,Other cereals,816.18,16.19,16.19,27.39
+Ethiopia,2014,Pulses,189.35,2.66,2.66,13.71
+Ethiopia,2014,Rice,25.10,17.15,17.15,0.51
+Ethiopia,2014,Roots and tubers,107.60,0.00,0.00,1.53
+Ethiopia,2014,Sugar,59.82,36.67,36.67,0.01
+Ethiopia,2014,Vegetable oils,79.46,59.48,71.65,0.00
+Ethiopia,2014,Wheat,446.16,93.94,93.94,14.09
+Ethiopia,2015,Everything else,67.60,2.54,2.54,1.98
+Ethiopia,2015,Fruit and vegetables,25.41,0.56,0.56,0.90
+Ethiopia,2015,Maize,448.08,0.38,0.38,9.27
+Ethiopia,2015,Meat and fish,39.47,0.05,0.05,3.74
+Ethiopia,2015,Milk and dairy,63.87,0.61,0.61,2.95
+Ethiopia,2015,Oilseeds and nuts,21.30,0.84,0.84,0.99
+Ethiopia,2015,Other cereals,831.70,20.68,20.68,27.78
+Ethiopia,2015,Pulses,220.00,4.90,4.90,15.83
+Ethiopia,2015,Rice,33.84,25.61,25.61,0.69
+Ethiopia,2015,Roots and tubers,69.79,0.00,0.00,1.11
+Ethiopia,2015,Sugar,62.87,41.72,41.72,0.01
+Ethiopia,2015,Vegetable oils,129.18,107.86,122.24,0.00
+Ethiopia,2015,Wheat,461.80,105.45,105.45,14.60
+Ethiopia,2016,Everything else,69.66,1.37,1.37,2.02
+Ethiopia,2016,Fruit and vegetables,27.88,1.21,1.21,1.00
+Ethiopia,2016,Maize,480.00,0.43,0.43,9.93
+Ethiopia,2016,Meat and fish,41.22,0.05,0.05,3.88
+Ethiopia,2016,Milk and dairy,60.12,0.45,0.45,2.79
+Ethiopia,2016,Oilseeds and nuts,17.88,0.37,0.37,0.63
+Ethiopia,2016,Other cereals,829.28,23.81,23.81,27.67
+Ethiopia,2016,Pulses,215.85,6.54,6.54,15.67
+Ethiopia,2016,Rice,28.89,22.49,22.49,0.59
+Ethiopia,2016,Roots and tubers,65.84,0.00,0.00,1.03
+Ethiopia,2016,Sugar,64.68,44.28,44.28,0.00
+Ethiopia,2016,Vegetable oils,94.69,69.97,87.68,0.00
+Ethiopia,2016,Wheat,456.56,165.58,165.58,14.43
+Ethiopia,2017,Everything else,71.26,2.02,2.02,2.02
+Ethiopia,2017,Fruit and vegetables,27.64,1.02,1.02,1.00
+Ethiopia,2017,Maize,541.01,2.06,2.06,11.19
+Ethiopia,2017,Meat and fish,38.28,0.04,0.04,3.63
+Ethiopia,2017,Milk and dairy,57.82,0.57,0.57,2.69
+Ethiopia,2017,Oilseeds and nuts,22.01,0.16,0.16,1.01
+Ethiopia,2017,Other cereals,834.04,25.54,25.54,27.84
+Ethiopia,2017,Pulses,214.78,6.07,6.07,15.55
+Ethiopia,2017,Rice,40.70,32.38,32.38,0.83
+Ethiopia,2017,Roots and tubers,72.70,0.00,0.00,1.15
+Ethiopia,2017,Sugar,52.30,35.33,35.33,0.00
+Ethiopia,2017,Vegetable oils,100.11,75.49,94.67,0.00
+Ethiopia,2017,Wheat,422.21,85.78,85.78,13.35
+Ethiopia,2018,Everything else,78.21,2.04,2.04,2.21
+Ethiopia,2018,Fruit and vegetables,28.10,1.06,1.06,1.03
+Ethiopia,2018,Maize,508.38,0.85,0.85,10.52
+Ethiopia,2018,Meat and fish,37.80,0.03,0.03,3.57
+Ethiopia,2018,Milk and dairy,58.04,0.48,0.48,2.70
+Ethiopia,2018,Oilseeds and nuts,27.31,0.16,0.16,1.47
+Ethiopia,2018,Other cereals,812.71,19.81,19.81,27.28
+Ethiopia,2018,Pulses,188.85,3.56,3.56,13.81
+Ethiopia,2018,Rice,61.64,52.36,52.36,1.25
+Ethiopia,2018,Roots and tubers,64.68,0.00,0.00,1.05
+Ethiopia,2018,Sugar,82.13,63.80,63.80,0.01
+Ethiopia,2018,Vegetable oils,111.44,88.92,106.39,0.00
+Ethiopia,2018,Wheat,435.49,94.19,94.19,13.77
+Ethiopia,2019,Everything else,71.95,1.52,1.52,1.98
+Ethiopia,2019,Fruit and vegetables,26.90,1.06,1.06,0.96
+Ethiopia,2019,Maize,476.55,4.02,4.02,9.86
+Ethiopia,2019,Meat and fish,40.50,0.14,0.14,3.89
+Ethiopia,2019,Milk and dairy,66.93,0.93,0.93,3.10
+Ethiopia,2019,Oilseeds and nuts,11.20,0.26,0.26,0.52
+Ethiopia,2019,Other cereals,874.75,13.68,13.68,29.30
+Ethiopia,2019,Pulses,180.30,3.04,3.04,13.21
+Ethiopia,2019,Rice,50.23,41.47,41.47,1.02
+Ethiopia,2019,Roots and tubers,67.35,0.00,0.00,1.07
+Ethiopia,2019,Sugar,53.63,36.20,36.20,0.00
+Ethiopia,2019,Vegetable oils,69.60,47.68,64.49,0.00
+Ethiopia,2019,Wheat,468.80,103.58,103.58,14.81
+Ethiopia,2020,Everything else,71.73,3.65,3.65,2.04
+Ethiopia,2020,Fruit and vegetables,35.07,0.87,0.87,1.00
+Ethiopia,2020,Maize,482.29,4.01,4.01,9.98
+Ethiopia,2020,Meat and fish,41.76,0.03,0.03,3.98
+Ethiopia,2020,Milk and dairy,78.89,1.53,1.53,3.67
+Ethiopia,2020,Oilseeds and nuts,30.60,0.06,0.06,1.51
+Ethiopia,2020,Other cereals,817.91,11.87,11.87,27.45
+Ethiopia,2020,Pulses,198.34,15.31,15.31,14.50
+Ethiopia,2020,Rice,66.60,60.86,60.86,1.35
+Ethiopia,2020,Roots and tubers,74.96,0.00,0.00,1.26
+Ethiopia,2020,Sugar,80.47,68.82,68.82,0.00
+Ethiopia,2020,Vegetable oils,125.22,107.56,118.49,0.00
+Ethiopia,2020,Wheat,444.71,80.00,80.00,14.05
+Ethiopia,2021,Everything else,69.78,2.38,2.38,1.96
+Ethiopia,2021,Fruit and vegetables,38.75,0.39,0.39,1.06
+Ethiopia,2021,Maize,474.70,0.31,0.31,9.82
+Ethiopia,2021,Meat and fish,38.69,0.09,0.09,3.68
+Ethiopia,2021,Milk and dairy,63.74,1.48,1.48,2.97
+Ethiopia,2021,Oilseeds and nuts,22.18,0.00,0.00,1.09
+Ethiopia,2021,Other cereals,786.23,8.50,8.50,26.55
+Ethiopia,2021,Pulses,205.95,14.25,14.25,15.05
+Ethiopia,2021,Rice,71.33,65.28,65.28,1.45
+Ethiopia,2021,Roots and tubers,50.62,0.00,0.00,0.91
+Ethiopia,2021,Sugar,80.77,73.99,73.99,0.00
+Ethiopia,2021,Vegetable oils,168.69,151.07,162.78,0.00
+Ethiopia,2021,Wheat,482.65,125.71,125.71,15.24
+Ethiopia,2022,Everything else,56.85,2.47,2.47,1.52
+Ethiopia,2022,Fruit and vegetables,46.50,0.25,0.25,1.54
+Ethiopia,2022,Maize,471.01,0.48,0.48,9.74
+Ethiopia,2022,Meat and fish,38.44,0.06,0.06,3.66
+Ethiopia,2022,Milk and dairy,61.74,0.85,0.85,2.87
+Ethiopia,2022,Oilseeds and nuts,28.64,0.14,0.14,1.15
+Ethiopia,2022,Other cereals,788.41,2.31,2.31,26.69
+Ethiopia,2022,Pulses,204.26,14.08,14.08,14.91
+Ethiopia,2022,Rice,67.41,55.55,55.55,1.37
+Ethiopia,2022,Roots and tubers,90.18,0.00,0.00,1.81
+Ethiopia,2022,Sugar,78.17,68.96,68.96,0.00
+Ethiopia,2022,Vegetable oils,149.61,134.25,144.06,0.00
+Ethiopia,2022,Wheat,480.53,93.67,93.67,15.18
+Ethiopia,2023,Everything else,64.67,2.86,2.86,1.79
+Ethiopia,2023,Fruit and vegetables,41.24,0.32,0.32,1.38
+Ethiopia,2023,Maize,471.47,1.02,1.02,9.75
+Ethiopia,2023,Meat and fish,38.23,0.05,0.05,3.63
+Ethiopia,2023,Milk and dairy,54.21,1.01,1.01,2.52
+Ethiopia,2023,Oilseeds and nuts,25.68,0.26,0.26,0.92
+Ethiopia,2023,Other cereals,829.69,1.36,1.36,27.94
+Ethiopia,2023,Pulses,194.90,9.73,9.73,14.29
+Ethiopia,2023,Rice,59.05,41.58,41.58,1.20
+Ethiopia,2023,Roots and tubers,88.37,0.00,0.00,1.75
+Ethiopia,2023,Sugar,77.72,60.12,60.12,0.01
+Ethiopia,2023,Vegetable oils,135.00,118.09,128.98,0.00
+Ethiopia,2023,Wheat,471.22,59.40,59.40,14.89
+Ethiopia,2024,Everything else,67.83,1.03,1.03,2.13
+Ethiopia,2024,Fruit and vegetables,41.62,0.11,0.11,1.40
+Ethiopia,2024,Maize,460.63,0.28,0.28,9.53
+Ethiopia,2024,Meat and fish,39.30,0.14,0.14,3.80
+Ethiopia,2024,Milk and dairy,52.90,0.58,0.58,2.44
+Ethiopia,2024,Oilseeds and nuts,25.31,0.13,0.13,1.02
+Ethiopia,2024,Other cereals,818.12,18.78,18.78,27.41
+Ethiopia,2024,Pulses,187.65,1.19,1.19,13.77
+Ethiopia,2024,Rice,59.76,43.98,43.98,1.21
+Ethiopia,2024,Roots and tubers,88.83,0.00,0.00,1.78
+Ethiopia,2024,Sugar,75.78,53.39,53.39,0.01
+Ethiopia,2024,Vegetable oils,147.84,131.08,141.52,0.00
+Ethiopia,2024,Wheat,471.97,97.30,97.30,14.90
+Kenya,2010,Everything else,31.75,3.57,3.57,0.34
+Kenya,2010,Fruit and vegetables,141.98,1.44,1.44,3.83
+Kenya,2010,Maize,654.59,47.39,47.39,13.54
+Kenya,2010,Meat and fish,104.99,0.45,0.45,9.55
+Kenya,2010,Milk and dairy,180.63,1.47,1.47,8.30
+Kenya,2010,Oilseeds and nuts,22.30,10.33,10.33,0.89
+Kenya,2010,Other cereals,20.97,3.14,3.14,0.57
+Kenya,2010,Pulses,104.59,10.98,10.98,7.14
+Kenya,2010,Rice,82.42,69.54,69.54,1.67
+Kenya,2010,Roots and tubers,175.09,0.04,0.04,3.17
+Kenya,2010,Sugar,178.19,55.68,55.68,0.08
+Kenya,2010,Vegetable oils,187.96,81.87,174.71,0.02
+Kenya,2010,Wheat,292.90,194.33,194.33,8.63
+Kenya,2011,Everything else,35.67,5.23,5.23,0.42
+Kenya,2011,Fruit and vegetables,111.47,2.51,2.51,3.01
+Kenya,2011,Maize,765.95,232.80,232.80,15.84
+Kenya,2011,Meat and fish,103.46,0.48,0.48,9.60
+Kenya,2011,Milk and dairy,178.79,1.73,1.73,8.20
+Kenya,2011,Oilseeds and nuts,26.70,9.32,9.32,0.95
+Kenya,2011,Other cereals,27.25,6.33,6.33,0.75
+Kenya,2011,Pulses,140.35,18.33,18.33,9.60
+Kenya,2011,Rice,81.05,69.02,69.02,1.65
+Kenya,2011,Roots and tubers,182.38,1.41,1.41,2.99
+Kenya,2011,Sugar,174.88,54.03,54.03,0.05
+Kenya,2011,Vegetable oils,101.47,41.40,87.69,0.01
+Kenya,2011,Wheat,254.30,222.83,222.83,7.49
+Kenya,2012,Everything else,36.34,4.98,4.98,0.44
+Kenya,2012,Fruit and vegetables,112.01,2.44,2.44,2.92
+Kenya,2012,Maize,702.59,195.50,195.50,14.53
+Kenya,2012,Meat and fish,93.29,0.72,0.72,8.70
+Kenya,2012,Milk and dairy,176.27,2.28,2.28,8.09
+Kenya,2012,Oilseeds and nuts,28.15,7.21,7.21,0.99
+Kenya,2012,Other cereals,33.89,5.48,5.48,0.92
+Kenya,2012,Pulses,149.18,12.95,12.95,10.21
+Kenya,2012,Rice,119.78,102.67,102.67,2.44
+Kenya,2012,Roots and tubers,215.36,1.45,1.45,3.52
+Kenya,2012,Sugar,181.90,34.11,34.11,0.07
+Kenya,2012,Vegetable oils,103.42,40.78,89.61,0.01
+Kenya,2012,Wheat,255.89,192.89,192.89,7.53
+Kenya,2013,Everything else,35.33,3.95,3.95,0.42
+Kenya,2013,Fruit and vegetables,122.01,1.79,1.79,3.36
+Kenya,2013,Maize,716.53,35.86,35.86,14.82
+Kenya,2013,Meat and fish,94.19,0.55,0.55,8.82
+Kenya,2013,Milk and dairy,169.07,1.68,1.68,7.77
+Kenya,2013,Oilseeds and nuts,38.87,7.41,7.41,1.49
+Kenya,2013,Other cereals,42.39,10.74,10.74,1.16
+Kenya,2013,Pulses,151.98,11.67,11.67,10.40
+Kenya,2013,Rice,95.15,80.11,80.11,1.93
+Kenya,2013,Roots and tubers,169.46,0.29,0.29,2.45
+Kenya,2013,Sugar,189.56,50.33,50.33,0.11
+Kenya,2013,Vegetable oils,192.81,73.21,180.01,0.03
+Kenya,2013,Wheat,216.02,157.22,157.22,6.37
+Kenya,2014,Everything else,39.05,4.39,4.39,0.44
+Kenya,2014,Fruit and vegetables,132.16,5.26,5.26,3.29
+Kenya,2014,Maize,678.01,114.74,114.74,14.02
+Kenya,2014,Meat and fish,99.95,1.01,1.01,9.33
+Kenya,2014,Milk and dairy,152.73,3.12,3.12,6.99
+Kenya,2014,Oilseeds and nuts,32.80,8.04,8.04,1.22
+Kenya,2014,Other cereals,39.35,7.93,7.93,1.08
+Kenya,2014,Pulses,147.44,15.16,15.16,10.07
+Kenya,2014,Rice,157.36,141.07,141.07,3.20
+Kenya,2014,Roots and tubers,178.09,0.09,0.09,2.71
+Kenya,2014,Sugar,188.21,47.58,47.58,0.08
+Kenya,2014,Vegetable oils,114.64,43.11,101.64,0.02
+Kenya,2014,Wheat,271.82,243.57,243.57,7.99
+Kenya,2015,Everything else,36.69,4.20,4.20,0.47
+Kenya,2015,Fruit and vegetables,112.82,4.80,4.80,3.15
+Kenya,2015,Maize,746.56,112.04,112.04,15.44
+Kenya,2015,Meat and fish,100.85,1.01,1.01,9.37
+Kenya,2015,Milk and dairy,154.09,4.99,4.99,7.10
+Kenya,2015,Oilseeds and nuts,29.01,8.37,8.37,1.06
+Kenya,2015,Other cereals,47.30,18.74,18.74,1.32
+Kenya,2015,Pulses,152.08,26.73,26.73,10.40
+Kenya,2015,Rice,125.44,111.58,111.58,2.55
+Kenya,2015,Roots and tubers,161.86,0.61,0.61,2.49
+Kenya,2015,Sugar,199.06,56.97,56.97,0.11
+Kenya,2015,Vegetable oils,113.79,40.53,100.08,0.01
+Kenya,2015,Wheat,255.23,232.47,232.47,7.53
+Kenya,2016,Everything else,33.40,4.89,4.89,0.46
+Kenya,2016,Fruit and vegetables,113.41,3.61,3.61,3.08
+Kenya,2016,Maize,720.62,122.67,122.67,14.90
+Kenya,2016,Meat and fish,100.96,1.49,1.49,9.37
+Kenya,2016,Milk and dairy,173.61,3.86,3.86,7.96
+Kenya,2016,Oilseeds and nuts,21.41,5.34,5.34,0.73
+Kenya,2016,Other cereals,28.70,12.33,12.33,0.82
+Kenya,2016,Pulses,141.90,26.26,26.26,9.70
+Kenya,2016,Rice,147.68,134.51,134.51,3.00
+Kenya,2016,Roots and tubers,129.81,0.31,0.31,1.87
+Kenya,2016,Sugar,201.31,63.94,63.94,0.10
+Kenya,2016,Vegetable oils,100.88,36.39,88.10,0.01
+Kenya,2016,Wheat,259.61,239.04,239.04,7.64
+Kenya,2017,Everything else,34.78,5.66,5.66,0.44
+Kenya,2017,Fruit and vegetables,114.74,3.01,3.01,3.14
+Kenya,2017,Maize,675.07,225.78,225.78,13.96
+Kenya,2017,Meat and fish,102.46,1.32,1.32,9.50
+Kenya,2017,Milk and dairy,155.45,7.16,7.16,7.15
+Kenya,2017,Oilseeds and nuts,21.05,5.49,5.49,0.72
+Kenya,2017,Other cereals,33.91,21.46,21.46,0.93
+Kenya,2017,Pulses,141.41,31.55,31.55,9.68
+Kenya,2017,Rice,145.45,133.67,133.67,2.96
+Kenya,2017,Roots and tubers,133.39,0.56,0.56,1.93
+Kenya,2017,Sugar,192.05,122.21,122.21,0.06
+Kenya,2017,Vegetable oils,159.64,62.78,147.24,0.02
+Kenya,2017,Wheat,283.60,280.75,280.75,8.36
+Kenya,2018,Everything else,32.68,5.83,5.83,0.43
+Kenya,2018,Fruit and vegetables,117.68,2.76,2.76,3.22
+Kenya,2018,Maize,690.87,91.19,91.19,14.29
+Kenya,2018,Meat and fish,100.45,1.39,1.39,9.32
+Kenya,2018,Milk and dairy,161.17,5.98,5.98,7.42
+Kenya,2018,Oilseeds and nuts,22.07,6.72,6.72,0.70
+Kenya,2018,Other cereals,24.77,12.99,12.99,0.68
+Kenya,2018,Pulses,141.36,30.88,30.88,9.68
+Kenya,2018,Rice,136.72,121.73,121.73,2.78
+Kenya,2018,Roots and tubers,157.22,1.92,1.92,2.31
+Kenya,2018,Sugar,196.29,78.54,78.54,0.08
+Kenya,2018,Vegetable oils,160.42,62.54,149.27,0.02
+Kenya,2018,Wheat,284.90,262.19,262.19,8.40
+Kenya,2019,Everything else,32.94,4.91,4.91,0.36
+Kenya,2019,Fruit and vegetables,133.55,1.22,1.22,3.57
+Kenya,2019,Maize,652.19,81.80,81.80,13.49
+Kenya,2019,Meat and fish,77.97,1.23,1.23,7.52
+Kenya,2019,Milk and dairy,171.95,8.02,8.02,7.92
+Kenya,2019,Oilseeds and nuts,22.93,8.12,8.12,0.73
+Kenya,2019,Other cereals,67.77,19.02,19.02,1.90
+Kenya,2019,Pulses,159.81,16.68,16.68,10.94
+Kenya,2019,Rice,131.81,113.06,113.06,2.68
+Kenya,2019,Roots and tubers,157.68,0.15,0.15,2.36
+Kenya,2019,Sugar,220.09,119.43,119.43,0.09
+Kenya,2019,Vegetable oils,161.58,64.36,149.93,0.02
+Kenya,2019,Wheat,287.46,249.47,249.47,8.50
+Kenya,2020,Everything else,35.09,7.20,7.20,0.77
+Kenya,2020,Fruit and vegetables,147.46,1.30,1.30,4.01
+Kenya,2020,Maize,588.94,91.00,91.00,12.18
+Kenya,2020,Meat and fish,70.62,1.01,1.01,6.88
+Kenya,2020,Milk and dairy,167.26,5.60,5.60,7.69
+Kenya,2020,Oilseeds and nuts,21.25,8.15,8.15,0.72
+Kenya,2020,Other cereals,26.47,4.25,4.25,0.74
+Kenya,2020,Pulses,156.32,19.13,19.13,10.72
+Kenya,2020,Rice,132.39,111.30,111.30,2.69
+Kenya,2020,Roots and tubers,139.47,0.12,0.12,2.09
+Kenya,2020,Sugar,247.90,94.39,94.39,0.15
+Kenya,2020,Vegetable oils,230.40,56.99,219.99,0.04
+Kenya,2020,Wheat,287.90,247.74,247.74,8.50
+Kenya,2021,Everything else,32.10,5.85,5.85,0.73
+Kenya,2021,Fruit and vegetables,144.35,1.19,1.19,3.86
+Kenya,2021,Maize,531.91,109.13,109.13,11.00
+Kenya,2021,Meat and fish,64.49,1.09,1.09,6.32
+Kenya,2021,Milk and dairy,180.36,4.99,4.99,8.27
+Kenya,2021,Oilseeds and nuts,17.05,6.25,6.25,0.59
+Kenya,2021,Other cereals,23.42,12.72,12.72,0.65
+Kenya,2021,Pulses,164.16,12.11,12.11,11.22
+Kenya,2021,Rice,131.81,110.91,110.91,2.68
+Kenya,2021,Roots and tubers,130.11,0.14,0.14,2.06
+Kenya,2021,Sugar,257.76,89.02,89.02,0.16
+Kenya,2021,Vegetable oils,207.95,60.92,203.45,0.04
+Kenya,2021,Wheat,277.30,251.65,251.65,8.18
+Kenya,2022,Everything else,39.71,6.92,6.92,0.88
+Kenya,2022,Fruit and vegetables,148.58,1.20,1.20,4.16
+Kenya,2022,Maize,489.62,130.38,130.38,10.13
+Kenya,2022,Meat and fish,59.94,1.14,1.14,5.70
+Kenya,2022,Milk and dairy,183.39,6.26,6.26,8.41
+Kenya,2022,Oilseeds and nuts,18.78,5.26,5.26,0.61
+Kenya,2022,Other cereals,41.56,15.95,15.95,1.15
+Kenya,2022,Pulses,206.76,17.54,17.54,14.16
+Kenya,2022,Rice,141.46,120.01,120.01,2.88
+Kenya,2022,Roots and tubers,138.93,0.20,0.20,1.99
+Kenya,2022,Sugar,254.71,71.11,71.11,0.14
+Kenya,2022,Vegetable oils,198.79,56.78,186.82,0.03
+Kenya,2022,Wheat,210.39,178.74,178.74,6.20
+Kenya,2023,Everything else,38.98,6.77,6.77,0.93
+Kenya,2023,Fruit and vegetables,140.68,1.13,1.13,3.72
+Kenya,2023,Maize,530.69,64.68,64.68,10.97
+Kenya,2023,Meat and fish,65.90,1.10,1.10,6.41
+Kenya,2023,Milk and dairy,180.61,5.23,5.23,8.29
+Kenya,2023,Oilseeds and nuts,17.03,5.07,5.07,0.56
+Kenya,2023,Other cereals,33.76,10.37,10.37,0.93
+Kenya,2023,Pulses,199.11,19.34,19.34,13.65
+Kenya,2023,Rice,184.04,159.65,159.65,3.74
+Kenya,2023,Roots and tubers,146.47,0.10,0.10,2.11
+Kenya,2023,Sugar,236.42,123.68,123.68,0.13
+Kenya,2023,Vegetable oils,196.58,71.83,190.29,0.03
+Kenya,2023,Wheat,190.04,179.90,179.90,5.61
+Kenya,2024,Everything else,35.88,6.21,6.21,0.81
+Kenya,2024,Fruit and vegetables,145.66,2.26,2.26,3.66
+Kenya,2024,Maize,513.13,71.96,71.96,10.61
+Kenya,2024,Meat and fish,71.30,1.42,1.42,7.04
+Kenya,2024,Milk and dairy,203.62,3.44,3.44,9.28
+Kenya,2024,Oilseeds and nuts,23.67,13.59,13.59,0.62
+Kenya,2024,Other cereals,27.66,5.50,5.50,0.77
+Kenya,2024,Pulses,165.79,11.73,11.73,11.35
+Kenya,2024,Rice,181.09,151.87,151.87,3.68
+Kenya,2024,Roots and tubers,141.08,1.02,1.02,2.07
+Kenya,2024,Sugar,270.04,73.81,73.81,0.18
+Kenya,2024,Vegetable oils,202.27,64.71,196.08,0.04
+Kenya,2024,Wheat,208.95,198.01,198.01,6.18
+Rwanda,2010,Everything else,154.04,3.77,3.77,0.76
+Rwanda,2010,Fruit and vegetables,304.55,1.69,1.69,5.36
+Rwanda,2010,Maize,431.32,104.01,104.01,10.41
+Rwanda,2010,Meat and fish,47.37,3.71,3.71,4.90
+Rwanda,2010,Milk and dairy,46.16,0.79,0.79,2.25
+Rwanda,2010,Oilseeds and nuts,67.61,4.45,4.45,5.28
+Rwanda,2010,Other cereals,117.02,9.52,9.52,3.27
+Rwanda,2010,Pulses,278.32,3.03,3.03,19.04
+Rwanda,2010,Rice,78.56,40.14,40.14,1.60
+Rwanda,2010,Roots and tubers,615.42,6.90,6.90,7.19
+Rwanda,2010,Sugar,62.25,49.35,49.35,0.03
+Rwanda,2010,Vegetable oils,88.68,80.45,80.45,0.00
+Rwanda,2010,Wheat,47.51,41.31,41.31,1.53
+Rwanda,2011,Everything else,141.64,3.35,3.35,0.72
+Rwanda,2011,Fruit and vegetables,319.55,1.30,1.30,5.43
+Rwanda,2011,Maize,452.97,62.79,62.79,10.94
+Rwanda,2011,Meat and fish,49.54,6.55,6.55,5.23
+Rwanda,2011,Milk and dairy,44.58,1.25,1.25,2.17
+Rwanda,2011,Oilseeds and nuts,49.56,5.34,5.34,3.61
+Rwanda,2011,Other cereals,109.24,9.80,9.80,3.05
+Rwanda,2011,Pulses,271.79,3.69,3.69,18.58
+Rwanda,2011,Rice,79.17,34.33,34.33,1.61
+Rwanda,2011,Roots and tubers,612.62,2.56,2.56,7.36
+Rwanda,2011,Sugar,59.62,48.60,48.60,0.02
+Rwanda,2011,Vegetable oils,96.75,87.43,87.43,0.00
+Rwanda,2011,Wheat,59.70,59.70,59.70,1.92
+Rwanda,2012,Everything else,150.40,4.32,4.32,0.80
+Rwanda,2012,Fruit and vegetables,326.64,2.13,2.13,5.52
+Rwanda,2012,Maize,482.07,76.84,76.84,11.69
+Rwanda,2012,Meat and fish,51.04,6.89,6.89,5.37
+Rwanda,2012,Milk and dairy,43.30,0.60,0.60,2.13
+Rwanda,2012,Oilseeds and nuts,29.16,5.87,5.87,2.00
+Rwanda,2012,Other cereals,102.37,14.70,14.70,2.85
+Rwanda,2012,Pulses,330.73,2.16,2.16,22.61
+Rwanda,2012,Rice,91.56,48.80,48.80,1.86
+Rwanda,2012,Roots and tubers,639.79,6.19,6.19,7.67
+Rwanda,2012,Sugar,76.95,65.86,65.86,0.03
+Rwanda,2012,Vegetable oils,76.59,69.48,69.48,0.00
+Rwanda,2012,Wheat,46.40,46.40,46.40,1.52
+Rwanda,2013,Everything else,118.90,3.90,3.90,0.89
+Rwanda,2013,Fruit and vegetables,232.99,2.42,2.42,4.31
+Rwanda,2013,Maize,509.27,48.03,48.03,12.35
+Rwanda,2013,Meat and fish,51.62,5.97,5.97,5.44
+Rwanda,2013,Milk and dairy,44.32,0.73,0.73,2.18
+Rwanda,2013,Oilseeds and nuts,31.38,1.65,1.65,2.23
+Rwanda,2013,Other cereals,97.01,0.00,0.00,2.70
+Rwanda,2013,Pulses,323.38,2.82,2.82,22.11
+Rwanda,2013,Rice,89.07,52.80,52.80,1.81
+Rwanda,2013,Roots and tubers,635.84,23.50,23.50,7.40
+Rwanda,2013,Sugar,59.62,55.93,55.93,0.02
+Rwanda,2013,Vegetable oils,58.05,52.97,52.97,0.00
+Rwanda,2013,Wheat,56.46,56.46,56.46,1.84
+Rwanda,2014,Everything else,101.98,4.05,4.05,0.78
+Rwanda,2014,Fruit and vegetables,189.08,1.38,1.38,3.64
+Rwanda,2014,Maize,465.75,70.63,70.63,11.32
+Rwanda,2014,Meat and fish,57.06,6.69,6.69,5.89
+Rwanda,2014,Milk and dairy,36.19,0.57,0.57,1.76
+Rwanda,2014,Oilseeds and nuts,30.71,10.08,10.08,1.94
+Rwanda,2014,Other cereals,98.14,12.99,12.99,2.74
+Rwanda,2014,Pulses,294.13,2.74,2.74,20.10
+Rwanda,2014,Rice,62.08,39.35,39.35,1.26
+Rwanda,2014,Roots and tubers,571.35,19.67,19.67,6.19
+Rwanda,2014,Sugar,88.74,80.40,80.40,0.02
+Rwanda,2014,Vegetable oils,48.48,43.61,43.61,0.00
+Rwanda,2014,Wheat,79.20,79.20,79.20,2.57
+Rwanda,2015,Everything else,111.65,7.07,7.07,0.91
+Rwanda,2015,Fruit and vegetables,183.78,1.42,1.42,3.45
+Rwanda,2015,Maize,292.69,64.46,64.46,7.12
+Rwanda,2015,Meat and fish,62.48,7.29,7.29,6.39
+Rwanda,2015,Milk and dairy,40.69,1.42,1.42,2.00
+Rwanda,2015,Oilseeds and nuts,35.33,10.92,10.92,2.36
+Rwanda,2015,Other cereals,94.69,16.75,16.75,2.63
+Rwanda,2015,Pulses,303.44,6.71,6.71,20.74
+Rwanda,2015,Rice,115.33,87.95,87.95,2.34
+Rwanda,2015,Roots and tubers,586.98,37.91,37.91,6.30
+Rwanda,2015,Sugar,114.67,108.57,108.57,0.03
+Rwanda,2015,Vegetable oils,66.18,60.33,60.33,0.00
+Rwanda,2015,Wheat,59.18,59.18,59.18,1.95
+Rwanda,2016,Everything else,113.52,7.70,7.70,0.92
+Rwanda,2016,Fruit and vegetables,179.38,2.21,2.21,3.34
+Rwanda,2016,Maize,325.58,94.33,94.33,7.88
+Rwanda,2016,Meat and fish,58.81,8.06,8.06,6.10
+Rwanda,2016,Milk and dairy,38.84,3.58,3.58,1.97
+Rwanda,2016,Oilseeds and nuts,35.27,9.54,9.54,2.40
+Rwanda,2016,Other cereals,101.30,7.31,7.31,2.83
+Rwanda,2016,Pulses,307.56,3.40,3.40,21.03
+Rwanda,2016,Rice,162.79,136.00,136.00,3.29
+Rwanda,2016,Roots and tubers,617.08,63.46,63.46,6.68
+Rwanda,2016,Sugar,97.43,88.11,88.11,0.03
+Rwanda,2016,Vegetable oils,94.93,90.04,90.04,0.00
+Rwanda,2016,Wheat,74.85,74.85,74.85,2.39
+Rwanda,2017,Everything else,96.72,7.22,7.22,0.83
+Rwanda,2017,Fruit and vegetables,175.75,1.37,1.37,3.39
+Rwanda,2017,Maize,326.67,113.18,113.18,7.89
+Rwanda,2017,Meat and fish,57.85,7.75,7.75,6.10
+Rwanda,2017,Milk and dairy,38.54,4.58,4.58,1.98
+Rwanda,2017,Oilseeds and nuts,40.66,10.75,10.75,2.73
+Rwanda,2017,Other cereals,100.39,14.68,14.68,2.79
+Rwanda,2017,Pulses,295.48,3.19,3.19,20.20
+Rwanda,2017,Rice,149.77,136.66,136.66,3.04
+Rwanda,2017,Roots and tubers,629.09,43.26,43.26,7.17
+Rwanda,2017,Sugar,150.30,140.79,140.79,0.03
+Rwanda,2017,Vegetable oils,103.47,97.85,97.85,0.00
+Rwanda,2017,Wheat,106.00,106.00,106.00,3.47
+Rwanda,2018,Everything else,100.89,7.36,7.36,0.88
+Rwanda,2018,Fruit and vegetables,178.18,1.71,1.71,3.42
+Rwanda,2018,Maize,337.96,115.36,115.36,8.21
+Rwanda,2018,Meat and fish,54.96,7.15,7.15,5.80
+Rwanda,2018,Milk and dairy,38.00,3.11,3.11,1.88
+Rwanda,2018,Oilseeds and nuts,39.50,10.84,10.84,2.51
+Rwanda,2018,Other cereals,113.27,24.06,24.06,3.16
+Rwanda,2018,Pulses,290.87,6.23,6.23,19.89
+Rwanda,2018,Rice,121.15,103.00,103.00,2.46
+Rwanda,2018,Roots and tubers,624.18,50.39,50.39,7.07
+Rwanda,2018,Sugar,91.35,87.64,87.64,0.03
+Rwanda,2018,Vegetable oils,122.17,115.93,115.93,0.00
+Rwanda,2018,Wheat,88.14,88.14,88.14,2.93
+Rwanda,2019,Everything else,100.75,5.07,5.07,0.80
+Rwanda,2019,Fruit and vegetables,186.41,1.26,1.26,3.49
+Rwanda,2019,Maize,274.69,52.35,52.35,6.75
+Rwanda,2019,Meat and fish,54.38,6.54,6.54,5.53
+Rwanda,2019,Milk and dairy,38.66,2.93,2.93,1.91
+Rwanda,2019,Oilseeds and nuts,38.45,14.32,14.32,2.68
+Rwanda,2019,Other cereals,103.11,13.95,13.95,2.87
+Rwanda,2019,Pulses,292.72,4.25,4.25,20.01
+Rwanda,2019,Rice,102.04,81.06,81.06,2.08
+Rwanda,2019,Roots and tubers,677.65,43.85,43.85,7.64
+Rwanda,2019,Sugar,98.55,94.25,94.25,0.03
+Rwanda,2019,Vegetable oils,141.47,125.14,125.14,0.00
+Rwanda,2019,Wheat,79.21,79.21,79.21,2.63
+Rwanda,2020,Everything else,102.32,4.20,4.20,0.95
+Rwanda,2020,Fruit and vegetables,196.74,1.25,1.25,3.60
+Rwanda,2020,Maize,314.09,71.84,71.84,7.70
+Rwanda,2020,Meat and fish,54.18,6.69,6.69,5.46
+Rwanda,2020,Milk and dairy,37.76,2.32,2.32,1.86
+Rwanda,2020,Oilseeds and nuts,34.28,9.65,9.65,2.31
+Rwanda,2020,Other cereals,106.04,17.24,17.24,2.95
+Rwanda,2020,Pulses,273.24,7.77,7.77,18.67
+Rwanda,2020,Rice,131.84,102.18,102.18,2.68
+Rwanda,2020,Roots and tubers,711.94,57.18,57.18,7.53
+Rwanda,2020,Sugar,103.16,98.72,98.72,0.03
+Rwanda,2020,Vegetable oils,37.93,28.20,29.53,0.00
+Rwanda,2020,Wheat,40.29,40.29,40.29,1.32
+Rwanda,2021,Everything else,108.35,10.51,10.51,1.03
+Rwanda,2021,Fruit and vegetables,202.35,2.01,2.01,3.69
+Rwanda,2021,Maize,280.70,41.23,41.23,6.94
+Rwanda,2021,Meat and fish,47.67,7.49,7.49,4.94
+Rwanda,2021,Milk and dairy,35.67,3.05,3.05,1.76
+Rwanda,2021,Oilseeds and nuts,36.12,12.48,12.48,2.69
+Rwanda,2021,Other cereals,108.58,16.61,16.61,3.02
+Rwanda,2021,Pulses,297.82,3.51,3.51,20.36
+Rwanda,2021,Rice,126.83,111.21,111.21,2.58
+Rwanda,2021,Roots and tubers,709.44,43.72,43.72,7.61
+Rwanda,2021,Sugar,127.02,121.96,121.96,0.03
+Rwanda,2021,Vegetable oils,170.72,152.42,152.42,0.00
+Rwanda,2021,Wheat,70.20,70.20,70.20,2.34
+Rwanda,2022,Everything else,109.78,18.67,18.67,1.14
+Rwanda,2022,Fruit and vegetables,205.05,3.29,3.29,3.75
+Rwanda,2022,Maize,313.76,84.28,84.28,7.72
+Rwanda,2022,Meat and fish,43.19,7.73,7.73,4.51
+Rwanda,2022,Milk and dairy,34.06,3.72,3.72,1.69
+Rwanda,2022,Oilseeds and nuts,42.03,14.27,14.27,3.22
+Rwanda,2022,Other cereals,122.77,20.82,20.82,3.42
+Rwanda,2022,Pulses,266.20,10.28,10.28,18.19
+Rwanda,2022,Rice,168.98,168.98,168.98,3.44
+Rwanda,2022,Roots and tubers,709.22,38.83,38.83,7.52
+Rwanda,2022,Sugar,169.81,164.23,164.23,0.05
+Rwanda,2022,Vegetable oils,197.03,174.54,174.54,0.00
+Rwanda,2022,Wheat,81.07,81.07,81.07,2.63
+Rwanda,2023,Everything else,103.55,9.69,9.69,1.00
+Rwanda,2023,Fruit and vegetables,207.83,3.77,3.77,3.78
+Rwanda,2023,Maize,308.45,34.09,34.09,7.44
+Rwanda,2023,Meat and fish,44.88,7.13,7.13,4.63
+Rwanda,2023,Milk and dairy,32.62,4.17,4.17,1.70
+Rwanda,2023,Oilseeds and nuts,33.58,9.44,9.44,2.54
+Rwanda,2023,Other cereals,111.01,19.06,19.06,3.09
+Rwanda,2023,Pulses,278.16,16.97,16.97,19.02
+Rwanda,2023,Rice,166.61,107.39,107.39,3.39
+Rwanda,2023,Roots and tubers,663.71,28.53,28.53,7.15
+Rwanda,2023,Sugar,162.36,148.92,148.92,0.04
+Rwanda,2023,Vegetable oils,191.24,175.72,175.88,0.00
+Rwanda,2023,Wheat,118.92,114.21,114.21,3.85
+Rwanda,2024,Everything else,102.97,6.92,6.92,0.94
+Rwanda,2024,Fruit and vegetables,209.78,1.93,1.93,3.74
+Rwanda,2024,Maize,433.34,90.83,90.83,10.39
+Rwanda,2024,Meat and fish,46.91,7.23,7.23,4.84
+Rwanda,2024,Milk and dairy,31.68,1.02,1.02,1.58
+Rwanda,2024,Oilseeds and nuts,36.25,5.09,5.09,2.77
+Rwanda,2024,Other cereals,107.78,20.29,20.29,3.00
+Rwanda,2024,Pulses,277.55,9.85,9.85,18.97
+Rwanda,2024,Rice,126.77,65.54,65.54,2.58
+Rwanda,2024,Roots and tubers,682.95,58.90,58.90,7.09
+Rwanda,2024,Sugar,114.15,96.87,96.87,0.01
+Rwanda,2024,Vegetable oils,171.92,166.46,166.55,0.00
+Rwanda,2024,Wheat,77.55,69.39,69.39,2.50
+Tanzania,2010,Everything else,76.59,2.14,2.14,1.05
+Tanzania,2010,Fruit and vegetables,165.67,0.66,0.66,3.92
+Tanzania,2010,Maize,526.62,3.55,3.55,10.89
+Tanzania,2010,Meat and fish,66.66,0.46,0.46,6.42
+Tanzania,2010,Milk and dairy,75.64,0.84,0.84,3.63
+Tanzania,2010,Oilseeds and nuts,102.19,4.06,4.06,3.56
+Tanzania,2010,Other cereals,102.48,0.40,0.40,2.84
+Tanzania,2010,Pulses,167.19,0.00,0.00,11.46
+Tanzania,2010,Rice,190.55,8.15,8.15,3.86
+Tanzania,2010,Roots and tubers,360.56,0.08,0.08,3.25
+Tanzania,2010,Sugar,112.24,38.41,38.41,0.04
+Tanzania,2010,Vegetable oils,168.13,83.87,90.47,0.00
+Tanzania,2010,Wheat,131.63,131.63,131.63,4.15
+Tanzania,2011,Everything else,73.79,3.23,3.23,0.97
+Tanzania,2011,Fruit and vegetables,166.18,0.60,0.60,4.09
+Tanzania,2011,Maize,515.33,3.55,3.55,10.66
+Tanzania,2011,Meat and fish,68.39,0.57,0.57,6.58
+Tanzania,2011,Milk and dairy,77.63,1.28,1.28,3.72
+Tanzania,2011,Oilseeds and nuts,117.69,2.42,2.42,4.27
+Tanzania,2011,Other cereals,104.21,0.29,0.29,2.89
+Tanzania,2011,Pulses,186.39,0.32,0.32,12.72
+Tanzania,2011,Rice,197.14,6.77,6.77,4.00
+Tanzania,2011,Roots and tubers,355.17,0.13,0.13,3.12
+Tanzania,2011,Sugar,104.91,36.74,36.74,0.04
+Tanzania,2011,Vegetable oils,216.92,82.50,88.77,0.00
+Tanzania,2011,Wheat,111.62,111.62,111.62,3.52
+Tanzania,2012,Everything else,72.30,4.11,4.11,0.95
+Tanzania,2012,Fruit and vegetables,147.67,0.54,0.54,3.91
+Tanzania,2012,Maize,545.59,9.16,9.16,11.28
+Tanzania,2012,Meat and fish,70.71,0.63,0.63,6.86
+Tanzania,2012,Milk and dairy,80.01,1.05,1.05,3.83
+Tanzania,2012,Oilseeds and nuts,127.32,2.84,2.84,4.71
+Tanzania,2012,Other cereals,87.92,1.57,1.57,2.45
+Tanzania,2012,Pulses,179.57,0.09,0.09,12.26
+Tanzania,2012,Rice,201.62,6.81,6.81,4.09
+Tanzania,2012,Roots and tubers,360.41,0.28,0.28,3.15
+Tanzania,2012,Sugar,114.54,57.43,57.43,0.10
+Tanzania,2012,Vegetable oils,224.25,87.62,92.25,0.00
+Tanzania,2012,Wheat,114.16,114.16,114.16,3.60
+Tanzania,2013,Everything else,70.77,2.90,2.90,0.94
+Tanzania,2013,Fruit and vegetables,152.29,0.57,0.57,4.02
+Tanzania,2013,Maize,557.66,8.35,8.35,11.53
+Tanzania,2013,Meat and fish,73.18,0.89,0.89,7.15
+Tanzania,2013,Milk and dairy,80.59,1.09,1.09,3.86
+Tanzania,2013,Oilseeds and nuts,138.77,2.60,2.60,5.10
+Tanzania,2013,Other cereals,96.14,1.89,1.89,2.66
+Tanzania,2013,Pulses,174.55,0.60,0.60,11.95
+Tanzania,2013,Rice,208.95,16.88,16.88,4.23
+Tanzania,2013,Roots and tubers,358.26,0.17,0.17,3.14
+Tanzania,2013,Sugar,119.57,67.48,67.48,0.09
+Tanzania,2013,Vegetable oils,218.17,86.05,89.94,0.00
+Tanzania,2013,Wheat,115.19,115.19,115.19,3.64
+Tanzania,2014,Everything else,75.27,3.43,3.43,1.00
+Tanzania,2014,Fruit and vegetables,163.15,0.69,0.69,4.23
+Tanzania,2014,Maize,546.82,1.63,1.63,11.31
+Tanzania,2014,Meat and fish,74.68,1.58,1.58,7.21
+Tanzania,2014,Milk and dairy,81.43,1.46,1.46,3.91
+Tanzania,2014,Oilseeds and nuts,134.57,3.35,3.35,5.09
+Tanzania,2014,Other cereals,101.08,0.64,0.64,2.86
+Tanzania,2014,Pulses,181.38,0.63,0.63,12.41
+Tanzania,2014,Rice,206.18,1.82,1.82,4.19
+Tanzania,2014,Roots and tubers,348.45,0.44,0.44,3.07
+Tanzania,2014,Sugar,117.72,55.25,55.25,0.05
+Tanzania,2014,Vegetable oils,218.97,98.35,100.90,0.00
+Tanzania,2014,Wheat,127.24,122.54,122.54,4.00
+Tanzania,2015,Everything else,74.85,4.16,4.16,0.97
+Tanzania,2015,Fruit and vegetables,163.53,0.41,0.41,4.01
+Tanzania,2015,Maize,538.96,2.75,2.75,11.15
+Tanzania,2015,Meat and fish,78.27,1.14,1.14,7.62
+Tanzania,2015,Milk and dairy,81.31,0.67,0.67,3.91
+Tanzania,2015,Oilseeds and nuts,133.52,0.63,0.63,5.09
+Tanzania,2015,Other cereals,79.70,0.00,0.00,2.24
+Tanzania,2015,Pulses,177.72,0.33,0.33,12.20
+Tanzania,2015,Rice,211.73,4.76,4.76,4.30
+Tanzania,2015,Roots and tubers,370.07,0.14,0.14,3.25
+Tanzania,2015,Sugar,118.07,46.04,46.04,0.03
+Tanzania,2015,Vegetable oils,227.71,86.83,94.67,0.00
+Tanzania,2015,Wheat,123.32,123.32,123.32,3.88
+Tanzania,2016,Everything else,70.34,3.82,3.82,0.91
+Tanzania,2016,Fruit and vegetables,156.08,0.44,0.44,4.26
+Tanzania,2016,Maize,535.67,1.32,1.32,11.08
+Tanzania,2016,Meat and fish,75.49,1.27,1.27,7.32
+Tanzania,2016,Milk and dairy,81.31,1.32,1.32,3.90
+Tanzania,2016,Oilseeds and nuts,143.18,1.48,1.48,5.45
+Tanzania,2016,Other cereals,80.44,0.16,0.16,2.26
+Tanzania,2016,Pulses,176.68,0.68,0.68,12.10
+Tanzania,2016,Rice,216.89,0.78,0.78,4.41
+Tanzania,2016,Roots and tubers,366.32,0.30,0.30,3.23
+Tanzania,2016,Sugar,120.90,54.06,54.06,0.03
+Tanzania,2016,Vegetable oils,237.35,93.71,98.43,0.00
+Tanzania,2016,Wheat,132.13,124.60,124.60,4.14
+Tanzania,2017,Everything else,63.49,2.57,2.57,0.88
+Tanzania,2017,Fruit and vegetables,140.01,0.40,0.40,4.09
+Tanzania,2017,Maize,564.63,10.41,10.41,11.68
+Tanzania,2017,Meat and fish,75.55,1.06,1.06,7.16
+Tanzania,2017,Milk and dairy,77.01,0.81,0.81,3.70
+Tanzania,2017,Oilseeds and nuts,143.33,3.53,3.53,5.53
+Tanzania,2017,Other cereals,78.41,0.13,0.13,2.20
+Tanzania,2017,Pulses,180.76,0.92,0.92,12.39
+Tanzania,2017,Rice,222.53,0.09,0.09,4.52
+Tanzania,2017,Roots and tubers,353.40,0.12,0.12,3.06
+Tanzania,2017,Sugar,120.93,49.28,49.28,0.02
+Tanzania,2017,Vegetable oils,249.22,97.66,101.98,0.00
+Tanzania,2017,Wheat,110.45,110.45,110.45,3.48
+Tanzania,2018,Everything else,61.98,1.91,1.91,0.81
+Tanzania,2018,Fruit and vegetables,156.35,0.27,0.27,4.31
+Tanzania,2018,Maize,515.72,2.62,2.62,10.67
+Tanzania,2018,Meat and fish,75.70,0.59,0.59,7.19
+Tanzania,2018,Milk and dairy,84.62,0.53,0.53,4.06
+Tanzania,2018,Oilseeds and nuts,111.37,2.60,2.60,4.17
+Tanzania,2018,Other cereals,71.03,0.00,0.00,2.00
+Tanzania,2018,Pulses,192.39,1.53,1.53,13.13
+Tanzania,2018,Rice,260.39,0.15,0.15,5.29
+Tanzania,2018,Roots and tubers,382.76,0.12,0.12,3.31
+Tanzania,2018,Sugar,121.14,51.37,51.37,0.00
+Tanzania,2018,Vegetable oils,217.14,93.22,101.01,0.00
+Tanzania,2018,Wheat,112.38,106.54,106.54,3.54
+Tanzania,2019,Everything else,66.51,1.89,1.89,0.90
+Tanzania,2019,Fruit and vegetables,146.00,0.60,0.60,3.77
+Tanzania,2019,Maize,533.91,9.77,9.77,11.04
+Tanzania,2019,Meat and fish,77.90,0.67,0.67,7.31
+Tanzania,2019,Milk and dairy,90.99,1.31,1.31,4.37
+Tanzania,2019,Oilseeds and nuts,102.54,3.95,3.95,3.84
+Tanzania,2019,Other cereals,80.06,0.73,0.73,2.25
+Tanzania,2019,Pulses,171.12,1.80,1.80,11.73
+Tanzania,2019,Rice,237.14,0.00,0.00,4.82
+Tanzania,2019,Roots and tubers,374.96,0.07,0.07,3.12
+Tanzania,2019,Sugar,123.05,40.82,40.82,0.03
+Tanzania,2019,Vegetable oils,263.63,99.40,109.42,0.00
+Tanzania,2019,Wheat,119.28,114.07,114.07,3.74
+Tanzania,2020,Everything else,66.97,3.64,3.64,0.96
+Tanzania,2020,Fruit and vegetables,139.46,0.37,0.37,3.37
+Tanzania,2020,Maize,600.69,5.77,5.77,12.42
+Tanzania,2020,Meat and fish,91.29,0.58,0.58,8.62
+Tanzania,2020,Milk and dairy,98.63,1.21,1.21,4.73
+Tanzania,2020,Oilseeds and nuts,99.62,1.89,1.89,3.89
+Tanzania,2020,Other cereals,89.31,3.08,3.08,2.50
+Tanzania,2020,Pulses,149.00,0.94,0.94,10.22
+Tanzania,2020,Rice,234.18,0.09,0.09,4.76
+Tanzania,2020,Roots and tubers,370.31,0.44,0.44,3.09
+Tanzania,2020,Sugar,106.63,35.10,35.10,0.03
+Tanzania,2020,Vegetable oils,267.36,104.48,112.67,0.00
+Tanzania,2020,Wheat,90.11,85.06,85.06,2.83
+Tanzania,2021,Everything else,67.85,3.19,3.19,0.92
+Tanzania,2021,Fruit and vegetables,133.53,0.38,0.38,3.24
+Tanzania,2021,Maize,629.66,1.82,1.82,13.02
+Tanzania,2021,Meat and fish,92.59,0.72,0.72,8.74
+Tanzania,2021,Milk and dairy,97.19,1.12,1.12,4.66
+Tanzania,2021,Oilseeds and nuts,99.90,0.22,0.22,3.79
+Tanzania,2021,Other cereals,89.30,2.58,2.58,2.52
+Tanzania,2021,Pulses,162.85,0.87,0.87,11.15
+Tanzania,2021,Rice,240.76,1.86,1.86,4.89
+Tanzania,2021,Roots and tubers,349.59,0.75,0.75,3.00
+Tanzania,2021,Sugar,116.87,47.21,47.21,0.04
+Tanzania,2021,Vegetable oils,261.72,100.25,107.38,0.00
+Tanzania,2021,Wheat,77.81,75.57,75.57,2.44
+Tanzania,2022,Everything else,61.32,3.16,3.16,0.80
+Tanzania,2022,Fruit and vegetables,141.18,0.49,0.49,3.54
+Tanzania,2022,Maize,669.48,7.39,7.39,13.85
+Tanzania,2022,Meat and fish,93.26,0.81,0.81,8.77
+Tanzania,2022,Milk and dairy,105.43,1.21,1.21,5.06
+Tanzania,2022,Oilseeds and nuts,116.98,1.41,1.41,4.46
+Tanzania,2022,Other cereals,84.71,14.14,14.14,2.45
+Tanzania,2022,Pulses,154.25,1.00,1.00,10.59
+Tanzania,2022,Rice,279.93,10.16,10.16,5.69
+Tanzania,2022,Roots and tubers,340.56,0.10,0.10,2.20
+Tanzania,2022,Sugar,116.64,50.07,50.07,0.04
+Tanzania,2022,Vegetable oils,222.60,67.75,70.76,0.00
+Tanzania,2022,Wheat,89.65,86.66,86.66,2.81
+Tanzania,2023,Everything else,56.50,2.78,2.78,0.72
+Tanzania,2023,Fruit and vegetables,131.91,0.37,0.37,3.46
+Tanzania,2023,Maize,694.62,8.25,8.25,14.37
+Tanzania,2023,Meat and fish,108.63,0.78,0.78,10.22
+Tanzania,2023,Milk and dairy,107.01,1.15,1.15,5.14
+Tanzania,2023,Oilseeds and nuts,81.38,0.53,0.53,2.90
+Tanzania,2023,Other cereals,62.26,0.08,0.08,1.75
+Tanzania,2023,Pulses,162.21,0.93,0.93,11.12
+Tanzania,2023,Rice,299.60,35.59,35.59,6.09
+Tanzania,2023,Roots and tubers,391.78,0.20,0.20,2.44
+Tanzania,2023,Sugar,99.38,36.44,36.44,0.02
+Tanzania,2023,Vegetable oils,218.81,70.53,71.90,0.00
+Tanzania,2023,Wheat,99.68,98.61,98.61,3.14
+Tanzania,2024,Everything else,59.00,3.43,3.43,0.79
+Tanzania,2024,Fruit and vegetables,129.04,0.44,0.44,3.37
+Tanzania,2024,Maize,701.68,1.95,1.95,14.51
+Tanzania,2024,Meat and fish,113.77,0.76,0.76,10.66
+Tanzania,2024,Milk and dairy,113.44,1.16,1.16,5.45
+Tanzania,2024,Oilseeds and nuts,100.16,0.21,0.21,3.82
+Tanzania,2024,Other cereals,64.90,0.12,0.12,1.83
+Tanzania,2024,Pulses,162.74,0.13,0.13,11.15
+Tanzania,2024,Rice,268.02,6.76,6.76,5.45
+Tanzania,2024,Roots and tubers,356.28,0.20,0.20,2.33
+Tanzania,2024,Sugar,116.49,48.24,48.24,0.03
+Tanzania,2024,Vegetable oils,234.51,83.19,84.01,0.00
+Tanzania,2024,Wheat,112.99,109.51,109.51,3.55
+Uganda,2010,Everything else,96.17,3.21,3.21,1.33
+Uganda,2010,Fruit and vegetables,325.65,0.99,0.99,5.22
+Uganda,2010,Maize,448.51,1.43,1.43,9.28
+Uganda,2010,Meat and fish,108.12,0.30,0.30,10.76
+Uganda,2010,Milk and dairy,74.35,0.49,0.49,3.47
+Uganda,2010,Oilseeds and nuts,94.35,2.04,2.04,3.78
+Uganda,2010,Other cereals,85.71,3.53,3.53,2.32
+Uganda,2010,Pulses,237.17,0.22,0.22,16.20
+Uganda,2010,Rice,50.27,21.75,21.75,1.02
+Uganda,2010,Roots and tubers,463.64,0.00,0.00,4.34
+Uganda,2010,Sugar,101.75,41.09,41.09,0.03
+Uganda,2010,Vegetable oils,244.19,121.88,132.13,0.00
+Uganda,2010,Wheat,77.30,77.30,77.30,2.49
+Uganda,2011,Everything else,105.41,5.26,5.26,1.44
+Uganda,2011,Fruit and vegetables,315.21,0.65,0.65,5.15
+Uganda,2011,Maize,496.96,5.60,5.60,10.28
+Uganda,2011,Meat and fish,109.16,0.12,0.12,10.91
+Uganda,2011,Milk and dairy,74.10,0.69,0.69,3.45
+Uganda,2011,Oilseeds and nuts,112.08,0.51,0.51,4.46
+Uganda,2011,Other cereals,89.16,4.22,4.22,2.40
+Uganda,2011,Pulses,220.61,0.67,0.67,15.07
+Uganda,2011,Rice,56.19,25.25,25.25,1.14
+Uganda,2011,Roots and tubers,408.61,0.42,0.42,3.84
+Uganda,2011,Sugar,113.31,50.06,50.06,0.07
+Uganda,2011,Vegetable oils,225.27,97.54,107.46,0.00
+Uganda,2011,Wheat,84.59,84.59,84.59,2.73
+Uganda,2012,Everything else,98.18,6.31,6.31,1.36
+Uganda,2012,Fruit and vegetables,296.81,1.13,1.13,5.00
+Uganda,2012,Maize,489.79,3.49,3.49,10.13
+Uganda,2012,Meat and fish,104.93,0.38,0.38,10.42
+Uganda,2012,Milk and dairy,74.05,0.61,0.61,3.45
+Uganda,2012,Oilseeds and nuts,92.04,0.25,0.25,3.71
+Uganda,2012,Other cereals,74.49,4.51,4.51,1.98
+Uganda,2012,Pulses,203.09,0.79,0.79,13.87
+Uganda,2012,Rice,53.46,35.81,35.81,1.09
+Uganda,2012,Roots and tubers,414.66,3.24,3.24,3.88
+Uganda,2012,Sugar,112.10,57.74,57.74,0.02
+Uganda,2012,Vegetable oils,233.08,109.59,119.86,0.00
+Uganda,2012,Wheat,102.99,102.99,102.99,3.31
+Uganda,2013,Everything else,87.08,3.92,3.92,1.25
+Uganda,2013,Fruit and vegetables,286.27,1.06,1.06,4.92
+Uganda,2013,Maize,492.27,1.32,1.32,10.18
+Uganda,2013,Meat and fish,105.10,0.18,0.18,10.43
+Uganda,2013,Milk and dairy,73.81,0.69,0.69,3.43
+Uganda,2013,Oilseeds and nuts,89.47,2.09,2.09,3.60
+Uganda,2013,Other cereals,60.79,1.79,1.79,1.61
+Uganda,2013,Pulses,212.27,0.16,0.16,14.50
+Uganda,2013,Rice,47.48,29.93,29.93,0.97
+Uganda,2013,Roots and tubers,410.68,0.50,0.50,3.82
+Uganda,2013,Sugar,148.97,58.19,58.19,0.04
+Uganda,2013,Vegetable oils,224.30,116.86,126.80,0.00
+Uganda,2013,Wheat,77.30,77.30,77.30,2.48
+Uganda,2014,Everything else,80.00,5.41,5.41,0.98
+Uganda,2014,Fruit and vegetables,257.10,0.80,0.80,4.60
+Uganda,2014,Maize,537.48,0.60,0.60,11.12
+Uganda,2014,Meat and fish,106.30,0.32,0.32,10.69
+Uganda,2014,Milk and dairy,75.23,0.79,0.79,3.50
+Uganda,2014,Oilseeds and nuts,89.59,1.36,1.36,3.67
+Uganda,2014,Other cereals,57.25,1.28,1.28,1.51
+Uganda,2014,Pulses,221.18,0.40,0.40,15.11
+Uganda,2014,Rice,67.87,43.55,43.55,1.38
+Uganda,2014,Roots and tubers,384.39,0.79,0.79,3.62
+Uganda,2014,Sugar,134.86,44.26,44.26,0.03
+Uganda,2014,Vegetable oils,251.12,163.78,173.58,0.00
+Uganda,2014,Wheat,95.52,95.52,95.52,3.05
+Uganda,2015,Everything else,82.44,7.11,7.11,1.07
+Uganda,2015,Fruit and vegetables,252.38,0.75,0.75,4.52
+Uganda,2015,Maize,471.39,1.15,1.15,9.75
+Uganda,2015,Meat and fish,96.49,0.33,0.33,9.62
+Uganda,2015,Milk and dairy,75.62,0.48,0.48,3.50
+Uganda,2015,Oilseeds and nuts,79.48,0.45,0.45,3.24
+Uganda,2015,Other cereals,63.06,1.23,1.23,1.68
+Uganda,2015,Pulses,202.74,0.83,0.83,13.85
+Uganda,2015,Rice,54.42,29.54,29.54,1.11
+Uganda,2015,Roots and tubers,385.60,5.83,5.83,3.62
+Uganda,2015,Sugar,149.28,46.95,46.95,0.04
+Uganda,2015,Vegetable oils,242.33,152.81,162.58,0.00
+Uganda,2015,Wheat,86.46,86.46,86.46,2.74
+Uganda,2016,Everything else,63.37,5.72,5.72,0.97
+Uganda,2016,Fruit and vegetables,200.00,0.82,0.82,3.92
+Uganda,2016,Maize,394.21,0.74,0.74,8.15
+Uganda,2016,Meat and fish,93.23,0.32,0.32,9.28
+Uganda,2016,Milk and dairy,71.90,0.33,0.33,3.34
+Uganda,2016,Oilseeds and nuts,78.43,1.07,1.07,3.14
+Uganda,2016,Other cereals,51.01,8.60,8.60,1.36
+Uganda,2016,Pulses,128.00,0.81,0.81,8.74
+Uganda,2016,Rice,56.12,32.87,32.87,1.17
+Uganda,2016,Roots and tubers,360.14,2.85,2.85,3.37
+Uganda,2016,Sugar,127.19,36.70,36.70,0.04
+Uganda,2016,Vegetable oils,252.02,162.19,171.99,0.00
+Uganda,2016,Wheat,98.00,98.00,98.00,3.16
+Uganda,2017,Everything else,66.44,5.36,5.36,0.88
+Uganda,2017,Fruit and vegetables,242.61,1.21,1.21,4.44
+Uganda,2017,Maize,432.47,1.25,1.25,8.94
+Uganda,2017,Meat and fish,90.01,0.61,0.61,8.99
+Uganda,2017,Milk and dairy,69.11,0.22,0.22,3.18
+Uganda,2017,Oilseeds and nuts,81.56,4.70,4.70,3.32
+Uganda,2017,Other cereals,25.32,0.56,0.56,0.66
+Uganda,2017,Pulses,152.77,2.02,2.02,10.44
+Uganda,2017,Rice,62.86,45.73,45.73,1.33
+Uganda,2017,Roots and tubers,353.55,4.04,4.04,3.37
+Uganda,2017,Sugar,146.83,50.04,50.04,0.03
+Uganda,2017,Vegetable oils,266.75,177.17,187.56,0.00
+Uganda,2017,Wheat,114.23,114.23,114.23,3.68
+Uganda,2018,Everything else,73.61,4.69,4.69,0.96
+Uganda,2018,Fruit and vegetables,317.24,1.49,1.49,5.36
+Uganda,2018,Maize,503.50,0.86,0.86,10.41
+Uganda,2018,Meat and fish,88.65,0.90,0.90,8.81
+Uganda,2018,Milk and dairy,88.03,1.88,1.88,3.99
+Uganda,2018,Oilseeds and nuts,73.20,3.99,3.99,2.96
+Uganda,2018,Other cereals,34.64,1.82,1.82,0.90
+Uganda,2018,Pulses,140.07,2.59,2.59,9.56
+Uganda,2018,Rice,58.69,41.33,41.33,1.20
+Uganda,2018,Roots and tubers,306.40,0.97,0.97,2.92
+Uganda,2018,Sugar,132.80,43.55,43.55,0.02
+Uganda,2018,Vegetable oils,257.01,170.47,180.42,0.00
+Uganda,2018,Wheat,104.59,104.59,104.59,3.37
+Uganda,2019,Everything else,68.79,4.70,4.70,0.76
+Uganda,2019,Fruit and vegetables,428.37,1.99,1.99,6.45
+Uganda,2019,Maize,407.29,2.50,2.50,8.42
+Uganda,2019,Meat and fish,92.83,1.17,1.17,9.63
+Uganda,2019,Milk and dairy,69.31,0.33,0.33,3.22
+Uganda,2019,Oilseeds and nuts,49.07,4.58,4.58,1.94
+Uganda,2019,Other cereals,20.88,3.00,3.00,0.54
+Uganda,2019,Pulses,74.71,2.51,2.51,5.09
+Uganda,2019,Rice,53.79,40.93,40.93,1.12
+Uganda,2019,Roots and tubers,276.57,7.79,7.79,2.54
+Uganda,2019,Sugar,135.10,47.05,47.05,0.02
+Uganda,2019,Vegetable oils,274.33,168.32,177.40,0.00
+Uganda,2019,Wheat,105.54,105.54,105.54,3.27
+Uganda,2020,Everything else,81.07,4.45,4.45,0.93
+Uganda,2020,Fruit and vegetables,515.01,2.93,2.93,7.44
+Uganda,2020,Maize,509.51,2.72,2.72,10.54
+Uganda,2020,Meat and fish,97.92,1.30,1.30,9.96
+Uganda,2020,Milk and dairy,105.27,0.27,0.27,4.90
+Uganda,2020,Oilseeds and nuts,55.97,8.60,8.60,2.24
+Uganda,2020,Other cereals,23.73,0.57,0.57,0.60
+Uganda,2020,Pulses,140.24,6.54,6.54,9.58
+Uganda,2020,Rice,90.12,60.26,60.26,1.84
+Uganda,2020,Roots and tubers,228.39,3.48,3.48,2.18
+Uganda,2020,Sugar,127.27,39.17,39.17,0.02
+Uganda,2020,Vegetable oils,288.97,177.60,186.73,0.00
+Uganda,2020,Wheat,91.21,91.21,91.21,2.83
+Uganda,2021,Everything else,85.36,4.58,4.58,1.01
+Uganda,2021,Fruit and vegetables,446.94,3.17,3.17,6.59
+Uganda,2021,Maize,523.32,14.67,14.67,10.82
+Uganda,2021,Meat and fish,100.92,1.11,1.11,10.30
+Uganda,2021,Milk and dairy,105.47,0.34,0.34,4.88
+Uganda,2021,Oilseeds and nuts,42.98,6.90,6.90,1.69
+Uganda,2021,Other cereals,37.97,4.91,4.91,1.01
+Uganda,2021,Pulses,96.40,4.51,4.51,6.58
+Uganda,2021,Rice,141.75,100.82,100.82,2.89
+Uganda,2021,Roots and tubers,246.54,6.85,6.85,2.43
+Uganda,2021,Sugar,125.93,25.25,25.25,0.02
+Uganda,2021,Vegetable oils,254.39,143.14,151.51,0.00
+Uganda,2021,Wheat,94.12,94.12,94.12,2.92
+Uganda,2022,Everything else,78.03,3.15,3.15,1.10
+Uganda,2022,Fruit and vegetables,462.62,3.37,3.37,6.82
+Uganda,2022,Maize,631.22,12.43,12.43,13.05
+Uganda,2022,Meat and fish,99.24,1.02,1.02,10.13
+Uganda,2022,Milk and dairy,122.03,0.15,0.15,5.67
+Uganda,2022,Oilseeds and nuts,69.92,8.22,8.22,2.84
+Uganda,2022,Other cereals,43.07,9.95,9.95,1.12
+Uganda,2022,Pulses,115.82,3.56,3.56,7.91
+Uganda,2022,Rice,108.62,66.05,66.05,2.21
+Uganda,2022,Roots and tubers,260.37,17.29,17.29,2.52
+Uganda,2022,Sugar,120.72,18.81,18.81,0.02
+Uganda,2022,Vegetable oils,226.93,117.99,126.11,0.00
+Uganda,2022,Wheat,82.08,82.08,82.08,2.55
+Uganda,2023,Everything else,82.34,2.68,2.68,1.12
+Uganda,2023,Fruit and vegetables,455.54,3.59,3.59,6.66
+Uganda,2023,Maize,635.10,6.11,6.11,13.14
+Uganda,2023,Meat and fish,109.73,1.05,1.05,10.86
+Uganda,2023,Milk and dairy,137.44,0.33,0.33,6.37
+Uganda,2023,Oilseeds and nuts,60.33,13.94,13.94,2.42
+Uganda,2023,Other cereals,31.24,2.70,2.70,0.82
+Uganda,2023,Pulses,121.95,10.33,10.33,8.33
+Uganda,2023,Rice,88.79,44.76,44.76,1.81
+Uganda,2023,Roots and tubers,224.59,7.57,7.57,2.24
+Uganda,2023,Sugar,119.15,17.44,17.44,0.03
+Uganda,2023,Vegetable oils,249.44,129.92,138.38,0.00
+Uganda,2023,Wheat,105.49,105.49,105.49,3.27
+Uganda,2024,Everything else,84.49,2.70,2.70,1.12
+Uganda,2024,Fruit and vegetables,448.42,4.99,4.99,6.61
+Uganda,2024,Maize,606.97,6.84,6.84,12.55
+Uganda,2024,Meat and fish,110.86,1.09,1.09,10.83
+Uganda,2024,Milk and dairy,192.00,0.34,0.34,8.63
+Uganda,2024,Oilseeds and nuts,50.83,7.65,7.65,2.03
+Uganda,2024,Other cereals,40.14,7.37,7.37,1.06
+Uganda,2024,Pulses,119.01,12.29,12.29,8.12
+Uganda,2024,Rice,90.59,53.22,53.22,1.84
+Uganda,2024,Roots and tubers,218.98,8.41,8.41,2.28
+Uganda,2024,Sugar,109.41,16.88,16.88,0.03
+Uganda,2024,Vegetable oils,268.38,160.56,168.11,0.00
+Uganda,2024,Wheat,101.68,101.68,101.68,3.16
+World,2010,Everything else,149.15,32.71,32.71,2.73
+World,2010,Fruit and vegetables,183.56,24.62,24.62,6.54
+World,2010,Maize,141.28,20.10,20.10,2.91
+World,2010,Meat and fish,262.53,38.69,38.69,25.13
+World,2010,Milk and dairy,174.21,39.52,39.52,7.94
+World,2010,Oilseeds and nuts,70.51,20.25,20.25,3.15
+World,2010,Other cereals,78.09,8.45,8.45,2.29
+World,2010,Pulses,59.78,9.65,9.65,4.10
+World,2010,Rice,527.55,40.90,40.90,10.80
+World,2010,Roots and tubers,142.98,12.97,12.97,2.13
+World,2010,Sugar,239.20,73.38,73.38,0.06
+World,2010,Vegetable oils,273.57,108.20,116.43,0.00
+World,2010,Wheat,526.61,168.60,168.60,17.04
+World,2011,Everything else,151.94,33.14,33.14,2.80
+World,2011,Fruit and vegetables,186.72,25.31,25.31,6.65
+World,2011,Maize,142.40,20.00,20.00,2.93
+World,2011,Meat and fish,261.39,39.49,39.49,25.10
+World,2011,Milk and dairy,175.89,40.22,40.22,8.01
+World,2011,Oilseeds and nuts,70.63,20.56,20.56,3.12
+World,2011,Other cereals,75.76,8.44,8.44,2.23
+World,2011,Pulses,59.62,10.89,10.89,4.08
+World,2011,Rice,539.96,44.38,44.38,11.06
+World,2011,Roots and tubers,144.50,12.61,12.61,2.15
+World,2011,Sugar,244.18,70.51,70.51,0.06
+World,2011,Vegetable oils,273.16,109.66,116.03,0.00
+World,2011,Wheat,525.50,161.80,161.80,17.03
+World,2012,Everything else,152.56,33.89,33.89,2.89
+World,2012,Fruit and vegetables,187.64,25.33,25.33,6.69
+World,2012,Maize,142.73,21.99,21.99,2.94
+World,2012,Meat and fish,261.92,39.46,39.46,25.16
+World,2012,Milk and dairy,178.52,43.77,43.77,8.12
+World,2012,Oilseeds and nuts,72.27,21.43,21.43,3.13
+World,2012,Other cereals,77.05,8.68,8.68,2.27
+World,2012,Pulses,61.07,10.34,10.34,4.18
+World,2012,Rice,525.73,44.37,44.37,10.77
+World,2012,Roots and tubers,144.19,14.74,14.74,2.15
+World,2012,Sugar,246.90,68.19,68.19,0.06
+World,2012,Vegetable oils,278.84,117.76,123.45,0.00
+World,2012,Wheat,525.83,182.79,182.79,17.01
+World,2013,Everything else,150.85,32.58,32.58,2.92
+World,2013,Fruit and vegetables,189.87,25.99,25.99,6.78
+World,2013,Maize,144.98,19.81,19.81,3.00
+World,2013,Meat and fish,264.31,39.44,39.44,25.39
+World,2013,Milk and dairy,177.66,44.81,44.81,8.07
+World,2013,Oilseeds and nuts,74.35,21.64,21.64,3.22
+World,2013,Other cereals,77.24,8.58,8.58,2.27
+World,2013,Pulses,61.67,10.48,10.48,4.22
+World,2013,Rice,528.32,44.74,44.74,10.82
+World,2013,Roots and tubers,143.37,14.39,14.39,2.14
+World,2013,Sugar,246.44,72.83,72.83,0.07
+World,2013,Vegetable oils,277.05,118.06,123.25,0.00
+World,2013,Wheat,527.21,172.41,172.41,17.03
+World,2014,Everything else,157.19,33.44,33.44,2.97
+World,2014,Fruit and vegetables,192.19,27.66,27.66,6.76
+World,2014,Maize,148.10,22.65,22.65,3.07
+World,2014,Meat and fish,268.67,40.51,40.51,25.86
+World,2014,Milk and dairy,182.47,44.05,44.05,8.29
+World,2014,Oilseeds and nuts,72.82,21.96,21.96,3.20
+World,2014,Other cereals,76.20,9.10,9.10,2.24
+World,2014,Pulses,62.49,11.27,11.27,4.27
+World,2014,Rice,523.02,46.75,46.75,10.71
+World,2014,Roots and tubers,147.05,15.95,15.95,2.18
+World,2014,Sugar,249.27,82.20,82.20,0.07
+World,2014,Vegetable oils,285.50,124.83,129.86,0.00
+World,2014,Wheat,529.23,180.77,180.77,17.08
+World,2015,Everything else,155.49,33.15,33.15,3.05
+World,2015,Fruit and vegetables,195.50,28.28,28.28,6.96
+World,2015,Maize,148.52,23.23,23.23,3.08
+World,2015,Meat and fish,270.52,39.66,39.66,26.05
+World,2015,Milk and dairy,181.11,43.17,43.17,8.24
+World,2015,Oilseeds and nuts,72.90,23.37,23.37,3.23
+World,2015,Other cereals,76.26,12.46,12.46,2.27
+World,2015,Pulses,59.70,11.86,11.86,4.12
+World,2015,Rice,518.24,47.57,47.57,10.62
+World,2015,Roots and tubers,142.13,16.80,16.80,2.11
+World,2015,Sugar,242.16,85.40,85.40,0.06
+World,2015,Vegetable oils,286.41,127.52,133.28,0.00
+World,2015,Wheat,529.56,176.84,176.84,17.09
+World,2016,Everything else,154.22,33.32,33.32,3.05
+World,2016,Fruit and vegetables,195.53,28.42,28.42,6.98
+World,2016,Maize,148.53,22.84,22.84,3.08
+World,2016,Meat and fish,272.62,41.02,41.02,26.30
+World,2016,Milk and dairy,183.05,44.71,44.71,8.30
+World,2016,Oilseeds and nuts,76.03,24.45,24.45,3.40
+World,2016,Other cereals,76.08,10.20,10.20,2.25
+World,2016,Pulses,63.56,11.96,11.96,4.38
+World,2016,Rice,509.99,44.68,44.68,10.45
+World,2016,Roots and tubers,140.29,17.31,17.31,2.08
+World,2016,Sugar,244.74,89.93,89.93,0.06
+World,2016,Vegetable oils,292.32,127.40,131.83,0.00
+World,2016,Wheat,542.86,194.94,194.94,17.54
+World,2017,Everything else,156.80,35.35,35.35,3.20
+World,2017,Fruit and vegetables,196.90,29.26,29.26,7.02
+World,2017,Maize,147.88,23.50,23.50,3.07
+World,2017,Meat and fish,274.02,41.75,41.75,26.46
+World,2017,Milk and dairy,185.48,45.70,45.70,8.40
+World,2017,Oilseeds and nuts,78.18,25.91,25.91,3.55
+World,2017,Other cereals,75.06,10.71,10.71,2.23
+World,2017,Pulses,67.74,13.66,13.66,4.66
+World,2017,Rice,515.17,51.83,51.83,10.56
+World,2017,Roots and tubers,140.63,17.49,17.49,2.12
+World,2017,Sugar,243.14,89.44,89.44,0.06
+World,2017,Vegetable oils,300.19,128.10,133.18,0.00
+World,2017,Wheat,544.01,202.85,202.85,17.57
+World,2018,Everything else,157.25,35.79,35.79,3.21
+World,2018,Fruit and vegetables,199.99,29.78,29.78,7.10
+World,2018,Maize,149.70,26.03,26.03,3.10
+World,2018,Meat and fish,278.30,42.32,42.32,26.85
+World,2018,Milk and dairy,189.59,46.09,46.09,8.59
+World,2018,Oilseeds and nuts,81.64,26.98,26.98,3.65
+World,2018,Other cereals,74.72,10.34,10.34,2.21
+World,2018,Pulses,63.35,11.33,11.33,4.35
+World,2018,Rice,517.73,51.98,51.98,10.61
+World,2018,Roots and tubers,140.65,15.43,15.43,2.10
+World,2018,Sugar,242.36,85.45,85.45,0.06
+World,2018,Vegetable oils,297.36,127.05,130.91,0.00
+World,2018,Wheat,535.11,201.66,201.66,17.28
+World,2019,Everything else,155.94,37.13,37.13,3.20
+World,2019,Fruit and vegetables,203.90,29.89,29.89,7.20
+World,2019,Maize,149.74,27.40,27.40,3.09
+World,2019,Meat and fish,279.43,44.95,44.95,27.11
+World,2019,Milk and dairy,198.51,46.96,46.96,8.98
+World,2019,Oilseeds and nuts,80.61,27.69,27.69,3.59
+World,2019,Other cereals,77.18,8.84,8.84,2.29
+World,2019,Pulses,62.60,12.19,12.19,4.30
+World,2019,Rice,513.00,52.04,52.04,10.51
+World,2019,Roots and tubers,141.99,14.78,14.78,2.11
+World,2019,Sugar,239.58,84.37,84.37,0.06
+World,2019,Vegetable oils,316.25,138.37,144.89,0.00
+World,2019,Wheat,529.47,190.55,190.55,17.09
+World,2020,Everything else,152.26,37.84,37.84,3.17
+World,2020,Fruit and vegetables,205.19,29.94,29.94,7.19
+World,2020,Maize,147.12,27.10,27.10,3.08
+World,2020,Meat and fish,273.13,44.06,44.06,26.71
+World,2020,Milk and dairy,202.98,46.52,46.52,9.22
+World,2020,Oilseeds and nuts,84.56,28.87,28.87,3.80
+World,2020,Other cereals,78.04,11.00,11.00,2.32
+World,2020,Pulses,65.83,13.01,13.01,4.52
+World,2020,Rice,513.82,53.54,53.54,10.52
+World,2020,Roots and tubers,144.95,15.67,15.67,2.10
+World,2020,Sugar,239.16,92.89,92.89,0.06
+World,2020,Vegetable oils,316.74,140.48,147.60,0.00
+World,2020,Wheat,537.90,202.85,202.85,17.35
+World,2021,Everything else,158.06,36.95,36.95,3.32
+World,2021,Fruit and vegetables,207.00,30.17,30.17,7.27
+World,2021,Maize,144.73,26.58,26.58,3.03
+World,2021,Meat and fish,279.46,44.94,44.94,27.05
+World,2021,Milk and dairy,208.88,48.91,48.91,9.51
+World,2021,Oilseeds and nuts,84.85,29.17,29.17,3.79
+World,2021,Other cereals,80.89,15.73,15.73,2.41
+World,2021,Pulses,65.67,13.21,13.21,4.50
+World,2021,Rice,508.94,56.93,56.93,10.42
+World,2021,Roots and tubers,146.43,18.08,18.08,2.12
+World,2021,Sugar,240.14,87.30,87.30,0.07
+World,2021,Vegetable oils,322.45,136.51,141.52,0.00
+World,2021,Wheat,536.15,203.58,203.58,17.25
+World,2022,Everything else,161.22,37.00,37.00,3.29
+World,2022,Fruit and vegetables,209.75,30.64,30.64,7.32
+World,2022,Maize,143.85,28.31,28.31,3.01
+World,2022,Meat and fish,286.34,44.66,44.66,27.50
+World,2022,Milk and dairy,210.13,48.22,48.22,9.56
+World,2022,Oilseeds and nuts,84.81,28.71,28.71,3.76
+World,2022,Other cereals,82.93,15.49,15.49,2.45
+World,2022,Pulses,66.97,12.66,12.66,4.58
+World,2022,Rice,522.28,63.61,63.61,10.69
+World,2022,Roots and tubers,148.28,21.33,21.33,2.15
+World,2022,Sugar,237.61,89.79,89.79,0.08
+World,2022,Vegetable oils,317.46,132.55,136.59,0.00
+World,2022,Wheat,531.75,193.79,193.79,17.11
+World,2023,Everything else,158.30,36.62,36.62,3.29
+World,2023,Fruit and vegetables,209.16,28.98,28.98,7.33
+World,2023,Maize,144.85,25.05,25.05,3.04
+World,2023,Meat and fish,286.67,43.41,43.41,27.55
+World,2023,Milk and dairy,212.86,47.10,47.10,9.70
+World,2023,Oilseeds and nuts,86.68,30.92,30.92,3.86
+World,2023,Other cereals,78.62,13.80,13.80,2.34
+World,2023,Pulses,67.19,15.60,15.60,4.61
+World,2023,Rice,519.35,56.70,56.70,10.63
+World,2023,Roots and tubers,151.44,19.38,19.38,2.19
+World,2023,Sugar,233.43,85.20,85.20,0.08
+World,2023,Vegetable oils,322.08,138.49,141.24,0.00
+World,2023,Wheat,540.32,209.37,209.37,17.39
+World,2024,Everything else,160.41,37.34,37.34,3.34
+World,2024,Fruit and vegetables,209.02,29.60,29.60,7.28
+World,2024,Maize,143.24,26.62,26.62,3.00
+World,2024,Meat and fish,289.09,44.97,44.97,27.84
+World,2024,Milk and dairy,214.68,48.91,48.91,9.80
+World,2024,Oilseeds and nuts,88.07,30.97,30.97,3.90
+World,2024,Other cereals,82.12,15.74,15.74,2.43
+World,2024,Pulses,68.09,15.46,15.46,4.67
+World,2024,Rice,514.65,61.27,61.27,10.53
+World,2024,Roots and tubers,151.10,19.43,19.43,2.19
+World,2024,Sugar,237.80,95.33,95.33,0.08
+World,2024,Vegetable oils,321.97,134.17,135.89,0.00
+World,2024,Wheat,543.89,216.02,216.02,17.51

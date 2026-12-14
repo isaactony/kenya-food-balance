@@ -1,0 +1,644 @@
+# The Metabase layer as code. Deployed by `python -I metabase/deploy.py --prune` after `metabase/connect.py`.
+#
+# Shorthand the deployer expands:
+#   "@column"          → a field ref on the question's model, typed from that model's columns
+#   "@column|year"     → the same with a temporal unit
+#   "metric:Name"      → one of the metrics below
+#   source: model:Name → built on that model in Metabase's visual editor
+# Questions with `sql:` are native SQL against the marts schema.
+
+collection: Kenya food balance
+
+models:
+  - name: Food balances
+    description: >-
+      Every FAO commodity balance for Kenya, Uganda, Tanzania, Ethiopia, Rwanda, Eastern Africa, Africa and the world,
+      2010 to 2024, in thousand tonnes.
+    sql: |
+      select area, item, is_aggregate, make_date(year, 1, 1) as year_start, production_kt, imports_kt, exports_kt,
+             domestic_supply_kt, food_kt, food_kg_per_person_year, kcal_per_person, import_dependency, self_sufficiency
+      from marts.mart_food_balances
+    columns:
+      area:                    {type: Text, name: Area, semantic: Category}
+      item:                    {type: Text, name: Food, semantic: Category}
+      is_aggregate:            {type: Boolean, name: Group total}
+      year_start:              {type: Date, name: Year}
+      production_kt:           {type: Decimal, name: Production (kt), settings: {decimals: 0}}
+      imports_kt:              {type: Decimal, name: Imports (kt), settings: {decimals: 0}}
+      exports_kt:              {type: Decimal, name: Exports (kt), settings: {decimals: 0}}
+      domestic_supply_kt:      {type: Decimal, name: Domestic supply (kt), settings: {decimals: 0}}
+      food_kt:                 {type: Decimal, name: Food (kt), settings: {decimals: 0}}
+      food_kg_per_person_year: {type: Decimal, name: Food per person (kg a year), settings: {decimals: 1}}
+      kcal_per_person:         {type: Decimal, name: Calories per person a day, settings: {decimals: 0}}
+      import_dependency:       {type: Decimal, name: Import dependency, settings: {number_style: percent, decimals: 0}}
+      self_sufficiency:        {type: Decimal, name: Self-sufficiency, settings: {number_style: percent, decimals: 0}}
+
+  - name: Trade partners
+    description: Kenya's imports of wheat, rice, palm oil, maize and sugar by supplying country, as Kenya and as each supplier reported them.
+    sql: |
+      select commodity_group, partner, make_date(year, 1, 1) as year_start, kenya_reported_t, kenya_reported_usd_k, partner_reported_t
+      from marts.mart_trade_partners
+    columns:
+      commodity_group:      {type: Text, name: Commodity, semantic: Category}
+      partner:              {type: Text, name: Supplier, semantic: Category}
+      year_start:           {type: Date, name: Year}
+      kenya_reported_t:     {type: Decimal, name: Imports by Kenya's records (t), settings: {decimals: 0}}
+      kenya_reported_usd_k: {type: Decimal, name: Import value ($000), settings: {decimals: 0}}
+      partner_reported_t:   {type: Decimal, name: Exports by supplier's records (t), settings: {decimals: 0}}
+
+  - name: Checks
+    description: Every consistency check run on FAO's food balances and trade records.
+    sql: select check_name, area, year::text as year, item, expected, actual, tolerance, status, explanation from marts.mart_checks
+    columns:
+      check_name:  {type: Text, name: Check, semantic: Category}
+      area:        {type: Text, name: Area, semantic: Category}
+      year:        {type: Text, name: Year}
+      item:        {type: Text, name: Food}
+      expected:    {type: Decimal, name: Expected}
+      actual:      {type: Decimal, name: Actual}
+      tolerance:   {type: Decimal, name: Tolerance}
+      status:      {type: Text, name: Status, semantic: Category}
+      explanation: {type: Text, name: Why}
+
+metrics:
+  - name: Imports (thousand tonnes)
+    model: Food balances
+    description: Imports summed over the selected foods and areas, in thousand tonnes.
+    aggregation: [sum, "@imports_kt"]
+  - name: Tonnes imported, Kenya's records
+    model: Trade partners
+    description: Imports summed over suppliers, in tonnes, as Kenya reported them to FAO.
+    aggregation: [sum, "@kenya_reported_t"]
+
+dashboards:
+
+  # -------------------------------------------------------------------------------------------
+  - name: What Kenya eats
+    description: Where Kenya's calories come from, which foods are grown at home and which are imported, and how the diet has changed since 2010.
+    cards:
+      - name: Calories per person a day, 2024
+        display: scalar
+        layout: [0, 0, 6, 3]
+        sql: select round(kcal_per_person) as "Calories" from marts.mart_import_share where area = 'Kenya' and year = 2024
+      - name: Imported calories, 2024
+        display: scalar
+        layout: [6, 0, 6, 3]
+        sql: select import_share_low as "Share" from marts.mart_import_share where area = 'Kenya' and year = 2024
+        viz: {column_settings: {'["name","Share"]': {number_style: percent, decimals: 1}}}
+      - name: Imported calories, 2010
+        display: scalar
+        layout: [12, 0, 6, 3]
+        sql: select import_share_low as "Share" from marts.mart_import_share where area = 'Kenya' and year = 2010
+        viz: {column_settings: {'["name","Share"]': {number_style: percent, decimals: 1}}}
+      - name: Calories from maize, 2024
+        display: scalar
+        layout: [18, 0, 6, 3]
+        sql: |
+          select m.kcal_per_person / t.kcal_per_person as "Share"
+          from marts.mart_food_balances m join marts.mart_food_balances t on t.area = m.area and t.year = m.year and t.item = 'Grand Total'
+          where m.area = 'Kenya' and m.year = 2024 and m.item = 'Maize and products'
+        viz: {column_settings: {'["name","Share"]': {number_style: percent, decimals: 0}}}
+      - name: Calories by food group, 2024
+        display: row
+        layout: [0, 3, 11, 11]
+        sql: |
+          select group_name as "Food group", round(kcal_per_person - imported_kcal_low) as "Grown in Kenya",
+                 round(imported_kcal_low) as "Imported"
+          from marts.mart_calorie_sources where area = 'Kenya' and year = 2024 order by kcal_per_person desc
+        viz:
+          graph.dimensions: ["Food group"]
+          graph.metrics: ["Grown in Kenya", "Imported"]
+          stackable.stack_type: stacked
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "Calories per person a day"
+          series_settings:
+            Grown in Kenya: {color: "#2370cd"}
+            Imported: {color: "#f47230"}
+      - name: Calories per person a day, grown and imported
+        display: area
+        layout: [11, 3, 13, 11]
+        sql: |
+          select year::text as "Year", round(kcal_per_person - imported_kcal_low) as "Grown in Kenya", round(imported_kcal_low) as "Imported"
+          from marts.mart_import_share where area = 'Kenya' order by year
+        viz:
+          graph.dimensions: ["Year"]
+          graph.metrics: ["Grown in Kenya", "Imported"]
+          stackable.stack_type: stacked
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          series_settings:
+            Grown in Kenya: {color: "#2370cd"}
+            Imported: {color: "#f47230"}
+      - name: Food per person, early 2010s and early 2020s
+        display: bar
+        layout: [0, 14, 14, 8]
+        sql: |
+          select case item when 'Maize and products' then 'Maize' when 'Wheat and products' then 'Wheat'
+                      when 'Rice and products' then 'Rice' when 'Sugar (Raw Equivalent)' then 'Sugar'
+                      when 'Vegetable Oils' then 'Vegetable oils' when 'Potatoes and products' then 'Potatoes'
+                      when 'Milk - Excluding Butter' then 'Milk' else item end as "Food",
+                 round(avg(food_kg_per_person_year) filter (where year between 2010 and 2012), 1) as "2010 to 2012",
+                 round(avg(food_kg_per_person_year) filter (where year between 2022 and 2024), 1) as "2022 to 2024"
+          from marts.mart_food_balances
+          where area = 'Kenya' and item in ('Maize and products', 'Wheat and products', 'Rice and products', 'Sugar (Raw Equivalent)',
+                'Vegetable Oils', 'Milk - Excluding Butter', 'Beans', 'Potatoes and products', 'Bananas')
+          group by 1 order by 3 desc
+        viz:
+          graph.dimensions: ["Food"]
+          graph.metrics: ["2010 to 2012", "2022 to 2024"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "kg per person a year"
+          series_settings:
+            2010 to 2012: {color: "#c9c9c6"}
+            2022 to 2024: {color: "#2370cd"}
+      - name: Calories by food group each year
+        display: table
+        layout: [14, 14, 10, 8]
+        sql: |
+          select group_name as "Food group",
+                 round(sum(kcal_per_person) filter (where year = 2010)) as "2010",
+                 round(sum(kcal_per_person) filter (where year = 2017)) as "2017",
+                 round(sum(kcal_per_person) filter (where year = 2024)) as "2024"
+          from marts.mart_calorie_sources where area = 'Kenya' group by 1 order by 4 desc
+        heatmap_columns: ["2024"]
+
+  # -------------------------------------------------------------------------------------------
+  - name: Imported staples
+    description: Production and imports of Kenya's staples year by year. Pick a food to see its balance.
+    parameters:
+      - {name: Food, slug: food, type: string/=, field: item, model: Food balances, default: ["Wheat and products"]}
+      - {name: Area, slug: area, type: string/=, field: area, model: Food balances, default: ["Kenya"]}
+    cards:
+      - name: Wheat imported, 2024
+        display: scalar
+        layout: [0, 0, 6, 3]
+        sql: select import_dependency as "Dependency" from marts.mart_food_balances where area = 'Kenya' and year = 2024 and item = 'Wheat and products'
+        viz: {column_settings: {'["name","Dependency"]': {number_style: percent, decimals: 0}}}
+      - name: Rice imported, 2024
+        display: scalar
+        layout: [6, 0, 6, 3]
+        sql: select import_dependency as "Dependency" from marts.mart_food_balances where area = 'Kenya' and year = 2024 and item = 'Rice and products'
+        viz: {column_settings: {'["name","Dependency"]': {number_style: percent, decimals: 0}}}
+      - name: Vegetable oils imported, 2024
+        display: scalar
+        layout: [12, 0, 6, 3]
+        sql: select import_dependency as "Dependency" from marts.mart_food_balances where area = 'Kenya' and year = 2024 and item = 'Vegetable Oils'
+        viz: {column_settings: {'["name","Dependency"]': {number_style: percent, decimals: 0}}}
+      - name: Maize imported, 2024
+        display: scalar
+        layout: [18, 0, 6, 3]
+        sql: select import_dependency as "Dependency" from marts.mart_food_balances where area = 'Kenya' and year = 2024 and item = 'Maize and products'
+        viz: {column_settings: {'["name","Dependency"]': {number_style: percent, decimals: 0}}}
+      - name: Production and imports
+        source: model:Food balances
+        display: bar
+        layout: [0, 3, 16, 10]
+        query:
+          aggregation: [[sum, "@production_kt"], "metric:Imports (thousand tonnes)"]
+          breakout: ["@year_start|year"]
+        viz:
+          series_settings: {sum: {title: Production}, Imports (thousand tonnes): {title: Imports}}
+          stackable.stack_type: stacked
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "Thousand tonnes"
+          graph.colors: ["#2370cd", "#f47230"]
+      - name: Import dependency
+        source: model:Food balances
+        display: line
+        layout: [16, 3, 8, 10]
+        query:
+          aggregation: [[avg, "@import_dependency"]]
+          breakout: ["@year_start|year"]
+        viz:
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          graph.colors: ["#f47230"]
+          graph.y_axis.auto_range: false
+          graph.y_axis.min: 0
+          graph.y_axis.max: 1
+          column_settings: {'["name","avg"]': {number_style: percent, decimals: 0}}
+      - name: Import dependency of five staples
+        display: line
+        layout: [0, 13, 14, 9]
+        sql: |
+          select year::text as "Year",
+                 max(import_dependency) filter (where item = 'Wheat and products') as "Wheat",
+                 max(import_dependency) filter (where item = 'Rice and products') as "Rice",
+                 max(import_dependency) filter (where item = 'Vegetable Oils') as "Vegetable oils",
+                 max(import_dependency) filter (where item = 'Sugar (Raw Equivalent)') as "Sugar",
+                 max(import_dependency) filter (where item = 'Maize and products') as "Maize"
+          from marts.mart_food_balances where area = 'Kenya' group by year order by year
+        viz:
+          graph.dimensions: ["Year"]
+          graph.metrics: ["Wheat", "Rice", "Vegetable oils", "Sugar", "Maize"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          column_settings:
+            '["name","Wheat"]': {number_style: percent}
+            '["name","Rice"]': {number_style: percent}
+            '["name","Vegetable oils"]': {number_style: percent}
+            '["name","Sugar"]': {number_style: percent}
+            '["name","Maize"]': {number_style: percent}
+          series_settings:
+            Wheat: {color: "#f47230"}
+            Rice: {color: "#c4501a"}
+            Vegetable oils: {color: "#f8a170"}
+            Sugar: {color: "#c9c9c6"}
+            Maize: {color: "#2370cd"}
+      - name: Self-sufficiency, 2024
+        display: row
+        layout: [14, 13, 10, 9]
+        sql: |
+          select case item when 'Maize and products' then 'Maize' when 'Wheat and products' then 'Wheat'
+                      when 'Rice and products' then 'Rice' when 'Sugar (Raw Equivalent)' then 'Sugar'
+                      when 'Vegetable Oils' then 'Vegetable oils' when 'Milk - Excluding Butter' then 'Milk' else item end as "Food",
+                 self_sufficiency as "Production over supply"
+          from marts.mart_food_balances
+          where area = 'Kenya' and year = 2024 and item in ('Maize and products', 'Wheat and products', 'Rice and products',
+                'Sugar (Raw Equivalent)', 'Vegetable Oils', 'Milk - Excluding Butter', 'Beans')
+          order by 2 desc
+        viz:
+          graph.dimensions: ["Food"]
+          graph.metrics: ["Production over supply"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          graph.show_values: true
+          column_settings: {'["name","Production over supply"]': {number_style: percent, decimals: 0}}
+          series_settings: {Production over supply: {color: "#2370cd"}}
+      - name: Staples year by year
+        display: table
+        layout: [0, 22, 24, 9]
+        sql: |
+          select year::text as "Year",
+                 round(max(production_kt) filter (where item = 'Wheat and products')) as "Wheat grown",
+                 round(max(imports_kt) filter (where item = 'Wheat and products')) as "Wheat imported",
+                 round(max(production_kt) filter (where item = 'Rice and products')) as "Rice grown",
+                 round(max(imports_kt) filter (where item = 'Rice and products')) as "Rice imported",
+                 round(max(production_kt) filter (where item = 'Vegetable Oils')) as "Oil made",
+                 round(max(imports_kt) filter (where item = 'Vegetable Oils')) as "Oil imported",
+                 round(max(production_kt) filter (where item = 'Maize and products')) as "Maize grown",
+                 round(max(imports_kt) filter (where item = 'Maize and products')) as "Maize imported"
+          from marts.mart_food_balances where area = 'Kenya' group by year order by year desc
+        heatmap_columns: ["Wheat imported", "Rice imported", "Oil imported", "Maize imported"]
+
+  # -------------------------------------------------------------------------------------------
+  - name: Kenya and its neighbours
+    description: How Kenya's reliance on imported food compares with Uganda, Tanzania, Ethiopia, Rwanda, the region, Africa and the world.
+    cards:
+      - name: Share of calories from imported food
+        display: line
+        layout: [0, 0, 16, 10]
+        sql: |
+          select year::text as "Year", area as "Area", import_share_low as "Share" from marts.mart_import_share order by year, area
+        viz:
+          graph.dimensions: ["Year", "Area"]
+          graph.metrics: ["Share"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          column_settings: {'["name","Share"]': {number_style: percent}}
+          series_settings:
+            Kenya: {color: "#f47230"}
+            Uganda: {color: "#c9c9c6"}
+            Tanzania: {color: "#c9c9c6"}
+            Ethiopia: {color: "#c9c9c6"}
+            Rwanda: {color: "#c9c9c6"}
+            Eastern Africa: {color: "#84b9f3"}
+            Africa: {color: "#2370cd"}
+            World: {color: "#666666"}
+      - name: Calories per person a day by area, 2024
+        display: row
+        layout: [16, 0, 8, 10]
+        sql: select area as "Area", round(kcal_per_person) as "Calories" from marts.mart_import_share where year = 2024 order by 2 desc
+        viz: {graph.dimensions: ["Area"], graph.metrics: ["Calories"], graph.x_axis.title_text: "", graph.y_axis.title_text: "",
+              graph.show_values: true, series_settings: {Calories: {color: "#2370cd"}}}
+      - name: Cereals imported by area, 2024
+        display: row
+        layout: [0, 10, 7, 8]
+        sql: |
+          select area as "Area", import_dependency as "Dependency" from marts.mart_food_balances
+          where year = 2024 and item = 'Cereals - Excluding Beer' order by 2 desc
+        viz: {graph.dimensions: ["Area"], graph.metrics: ["Dependency"], graph.x_axis.title_text: "", graph.y_axis.title_text: "",
+              graph.show_values: true, column_settings: {'["name","Dependency"]': {number_style: percent, decimals: 0}},
+              series_settings: {Dependency: {color: "#f47230"}}}
+      - name: Vegetable oils imported by area, 2024
+        display: row
+        layout: [7, 10, 7, 8]
+        sql: |
+          select area as "Area", import_dependency as "Dependency" from marts.mart_food_balances
+          where year = 2024 and item = 'Vegetable Oils' order by 2 desc
+        viz: {graph.dimensions: ["Area"], graph.metrics: ["Dependency"], graph.x_axis.title_text: "", graph.y_axis.title_text: "",
+              graph.show_values: true, column_settings: {'["name","Dependency"]': {number_style: percent, decimals: 0}},
+              series_settings: {Dependency: {color: "#f8a170"}}}
+      - name: Wheat per person
+        display: line
+        layout: [14, 10, 10, 8]
+        sql: |
+          select year::text as "Year", area as "Area", food_kg_per_person_year as "kg a year" from marts.mart_food_balances
+          where item = 'Wheat and products' and area in ('Kenya', 'Uganda', 'Tanzania', 'Ethiopia', 'Rwanda') order by year, area
+        viz:
+          graph.dimensions: ["Year", "Area"]
+          graph.metrics: ["kg a year"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "kg per person a year"
+          series_settings:
+            Kenya: {color: "#f47230"}
+            Uganda: {color: "#00b894"}
+            Tanzania: {color: "#f2a600"}
+            Ethiopia: {color: "#2370cd"}
+            Rwanda: {color: "#ee7fac"}
+      - name: Every area in 2024
+        display: table
+        layout: [0, 18, 24, 7]
+        sql: |
+          select s.area as "Area", round(s.kcal_per_person) as "Calories a day", s.import_share_low as "Calories imported",
+                 max(b.import_dependency) filter (where b.item = 'Cereals - Excluding Beer') as "Cereals imported",
+                 max(b.import_dependency) filter (where b.item = 'Vegetable Oils') as "Oils imported",
+                 round(max(b.food_kg_per_person_year) filter (where b.item = 'Rice and products'), 1) as "Rice kg a year",
+                 round(max(b.food_kg_per_person_year) filter (where b.item = 'Wheat and products'), 1) as "Wheat kg a year",
+                 round(max(b.population_thousands) filter (where b.item = 'Grand Total') / 1000, 1) as "People (m)"
+          from marts.mart_import_share s join marts.mart_food_balances b on b.area = s.area and b.year = s.year
+          where s.year = 2024 group by s.area, s.kcal_per_person, s.import_share_low order by 3 desc
+        heatmap_columns: ["Calories imported"]
+        viz:
+          column_settings:
+            '["name","Calories imported"]': {number_style: percent, decimals: 0}
+            '["name","Cereals imported"]': {number_style: percent, decimals: 0}
+            '["name","Oils imported"]': {number_style: percent, decimals: 0}
+
+  # -------------------------------------------------------------------------------------------
+  - name: Where the imports come from
+    description: Kenya's wheat, rice, palm oil, maize and sugar imports by supplying country, from FAO's detailed trade matrix. Pick a commodity.
+    parameters:
+      - {name: Commodity, slug: commodity, type: string/=, field: commodity_group, model: Trade partners, default: ["Wheat"]}
+    cards:
+      - name: Import bill, 2023 (US$ bn)
+        display: scalar
+        layout: [0, 0, 6, 3]
+        sql: select round(sum(kenya_reported_usd_k) / 1e6, 2) as "US$ bn" from marts.mart_trade_partners where year = 2023
+      - name: Wheat from Russia, 2023
+        display: scalar
+        layout: [6, 0, 6, 3]
+        sql: |
+          select sum(kenya_reported_t) filter (where partner = 'Russia') / sum(kenya_reported_t) as "Share"
+          from marts.mart_trade_partners where year = 2023 and commodity_group = 'Wheat'
+        viz: {column_settings: {'["name","Share"]': {number_style: percent, decimals: 0}}}
+      - name: Rice from India, 2023
+        display: scalar
+        layout: [12, 0, 6, 3]
+        sql: |
+          select sum(kenya_reported_t) filter (where partner = 'India') / sum(kenya_reported_t) as "Share"
+          from marts.mart_trade_partners where year = 2023 and commodity_group = 'Rice'
+        viz: {column_settings: {'["name","Share"]': {number_style: percent, decimals: 0}}}
+      - name: Palm oil from Malaysia, 2023
+        display: scalar
+        layout: [18, 0, 6, 3]
+        sql: |
+          select sum(kenya_reported_t) filter (where partner = 'Malaysia') / sum(kenya_reported_t) as "Share"
+          from marts.mart_trade_partners where year = 2023 and commodity_group = 'Palm oil'
+        viz: {column_settings: {'["name","Share"]': {number_style: percent, decimals: 0}}}
+      - name: Wheat by supplier
+        display: bar
+        layout: [0, 3, 15, 10]
+        sql: |
+          select year::text as "Year",
+                 case when partner in ('Russia', 'Ukraine', 'Argentina', 'Australia', 'Canada', 'United States') then partner
+                      else 'Everyone else' end as "Supplier",
+                 round(sum(kenya_reported_t) / 1000) as "Thousand tonnes"
+          from marts.mart_trade_partners where commodity_group = 'Wheat' and kenya_reported_t > 0 and year >= 2010
+          group by 1, 2 order by 1, 2
+        viz:
+          graph.dimensions: ["Year", "Supplier"]
+          graph.metrics: ["Thousand tonnes"]
+          stackable.stack_type: stacked
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "Thousand tonnes"
+          series_settings:
+            Russia: {color: "#257de0"}
+            Ukraine: {color: "#f47230"}
+            Argentina: {color: "#00b894"}
+            Australia: {color: "#f2a600"}
+            Canada: {color: "#ee7fac"}
+            United States: {color: "#008a17"}
+            Everyone else: {color: "#c9c9c6"}
+      - name: Suppliers in 2023
+        source: model:Trade partners
+        display: row
+        layout: [15, 3, 9, 10]
+        query:
+          aggregation: ["metric:Tonnes imported, Kenya's records"]
+          breakout: ["@partner"]
+          filter: [and, ["=", "@year_start", "2023-01-01"], [">", "@kenya_reported_t", 0]]
+          order-by: [[desc, [aggregation, 0]]]
+          limit: 8
+        viz: {graph.x_axis.title_text: "", graph.y_axis.title_text: "", graph.show_values: true, graph.colors: ["#f47230"]}
+      - name: Import bill by staple
+        display: bar
+        layout: [0, 13, 12, 9]
+        sql: |
+          select year::text as "Year", commodity_group as "Commodity", round(sum(kenya_reported_usd_k) / 1000) as "US$ m"
+          from marts.mart_trade_partners where year >= 2010 and kenya_reported_usd_k is not null group by 1, 2 order by 1, 2
+        viz:
+          graph.dimensions: ["Year", "Commodity"]
+          graph.metrics: ["US$ m"]
+          stackable.stack_type: stacked
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "US$ million"
+          series_settings:
+            Palm oil: {color: "#f47230"}
+            Wheat: {color: "#f2a600"}
+            Rice: {color: "#257de0"}
+            Sugar: {color: "#ee7fac"}
+            Maize: {color: "#00b894"}
+      - name: Kenya's records and suppliers' records
+        source: model:Trade partners
+        display: line
+        layout: [12, 13, 12, 9]
+        query:
+          aggregation: [[sum, "@kenya_reported_t"], [sum, "@partner_reported_t"]]
+          breakout: ["@year_start|year"]
+          filter: [">=", "@year_start", "2010-01-01"]
+        viz: {graph.x_axis.title_text: "", graph.y_axis.title_text: "Tonnes", graph.colors: ["#f47230", "#666666"],
+              series_settings: {sum: {title: Kenya's import records}, sum_2: {title: Suppliers' export records}}}
+      - name: Suppliers, 2023
+        source: model:Trade partners
+        display: table
+        layout: [0, 22, 24, 8]
+        query:
+          fields: ["@commodity_group", "@partner", "@kenya_reported_t", "@kenya_reported_usd_k", "@partner_reported_t"]
+          filter: [and, ["=", "@year_start", "2023-01-01"], [">", "@kenya_reported_t", 1000]]
+          order-by: [[desc, "@kenya_reported_t"]]
+        heatmap_columns: ["kenya_reported_t"]
+
+  # -------------------------------------------------------------------------------------------
+  - name: Hunger and food prices
+    description: FAO's food security indicators and consumer prices for Kenya, with the same measures for its neighbours.
+    cards:
+      - name: Undernourished, 2023 to 2025
+        display: scalar
+        layout: [0, 0, 6, 3]
+        sql: select value / 100 as "Share" from marts.mart_food_security where area = 'Kenya' and indicator = 'Undernourishment, % of people' order by year desc limit 1
+        viz: {column_settings: {'["name","Share"]': {number_style: percent, decimals: 1}}}
+      - name: Food insecure, 2023 to 2025
+        display: scalar
+        layout: [6, 0, 6, 3]
+        sql: select value / 100 as "Share" from marts.mart_food_security where area = 'Kenya' and indicator = 'Moderate or severe food insecurity, % of people' order by year desc limit 1
+        viz: {column_settings: {'["name","Share"]': {number_style: percent, decimals: 1}}}
+      - name: Food prices, times 2010
+        display: scalar
+        layout: [12, 0, 6, 3]
+        sql: |
+          select round(f.food_index / b.food_index, 2) as "Times" from marts.mart_food_prices f
+          join marts.mart_food_prices b on b.area = f.area and b.month = '2010-01-01'
+          where f.area = 'Kenya' order by f.month desc limit 1
+      - name: Food inflation, June 2026
+        display: scalar
+        layout: [18, 0, 6, 3]
+        sql: select food_inflation_pct / 100 as "Inflation" from marts.mart_food_prices where area = 'Kenya' and food_inflation_pct is not null order by month desc limit 1
+        viz: {column_settings: {'["name","Inflation"]': {number_style: percent, decimals: 1}}}
+      - name: Food prices and all prices
+        display: line
+        layout: [0, 3, 14, 9]
+        sql: |
+          select f.month as "Month", round(100 * f.food_index / b.food_index, 1) as "Food",
+                 round(100 * f.general_index / b.general_index, 1) as "All prices"
+          from marts.mart_food_prices f join marts.mart_food_prices b on b.area = f.area and b.month = '2010-01-01'
+          where f.area = 'Kenya' and f.month >= '2010-01-01' order by 1
+        viz:
+          graph.dimensions: ["Month"]
+          graph.metrics: ["Food", "All prices"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: "January 2010 = 100"
+          series_settings:
+            Food: {color: "#f47230"}
+            All prices: {color: "#c9c9c6"}
+      - name: Food inflation over twelve months
+        display: bar
+        layout: [14, 3, 10, 9]
+        sql: |
+          select month as "Month", food_inflation_pct / 100 as "Food inflation" from marts.mart_food_prices
+          where area = 'Kenya' and month >= '2015-01-01' and food_inflation_pct is not null order by 1
+        viz:
+          graph.dimensions: ["Month"]
+          graph.metrics: ["Food inflation"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          column_settings: {'["name","Food inflation"]': {number_style: percent, decimals: 0}}
+          series_settings: {Food inflation: {color: "#f47230"}}
+      - name: Hunger
+        display: line
+        layout: [0, 12, 12, 9]
+        sql: |
+          select year::text as "Year",
+                 max(value) filter (where indicator = 'Undernourishment, % of people') / 100 as "Undernourished",
+                 max(value) filter (where indicator = 'Moderate or severe food insecurity, % of people') / 100 as "Food insecure",
+                 max(value) filter (where indicator = 'Severe food insecurity, % of people') / 100 as "Severely food insecure"
+          from marts.mart_food_security where area = 'Kenya' and year >= 2010 group by year order by year
+        viz:
+          graph.dimensions: ["Year"]
+          graph.metrics: ["Undernourished", "Food insecure", "Severely food insecure"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          column_settings:
+            '["name","Undernourished"]': {number_style: percent}
+            '["name","Food insecure"]': {number_style: percent}
+            '["name","Severely food insecure"]': {number_style: percent}
+          series_settings:
+            Undernourished: {color: "#2370cd"}
+            Food insecure: {color: "#f47230"}
+            Severely food insecure: {color: "#c4501a"}
+      - name: Stunting, obesity and anaemia
+        display: line
+        layout: [12, 12, 12, 9]
+        sql: |
+          select year::text as "Year",
+                 max(value) filter (where indicator = 'Children under 5 who are stunted, %') / 100 as "Children under 5 stunted",
+                 max(value) filter (where indicator = 'Adults with obesity, %') / 100 as "Adults with obesity",
+                 max(value) filter (where indicator = 'Women 15 to 49 with anaemia, %') / 100 as "Women with anaemia"
+          from marts.mart_food_security where area = 'Kenya' and year >= 2010 group by year order by year
+        viz:
+          graph.dimensions: ["Year"]
+          graph.metrics: ["Children under 5 stunted", "Adults with obesity", "Women with anaemia"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          column_settings:
+            '["name","Children under 5 stunted"]': {number_style: percent}
+            '["name","Adults with obesity"]': {number_style: percent}
+            '["name","Women with anaemia"]': {number_style: percent}
+          series_settings:
+            Children under 5 stunted: {color: "#2370cd"}
+            Adults with obesity: {color: "#f2a600"}
+            Women with anaemia: {color: "#ee7fac"}
+      - name: Food imports as a share of exports
+        display: area
+        layout: [0, 21, 12, 8]
+        sql: |
+          select year::text as "Year", value / 100 as "Food imports over exports" from marts.mart_food_security
+          where area = 'Kenya' and year >= 2010 and indicator = 'Food imports, % of merchandise exports' order by year
+        viz:
+          graph.dimensions: ["Year"]
+          graph.metrics: ["Food imports over exports"]
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          column_settings: {'["name","Food imports over exports"]': {number_style: percent}}
+          series_settings: {Food imports over exports: {color: "#f47230"}}
+      - name: Undernourishment in the region, 2023 to 2025
+        display: row
+        layout: [12, 21, 12, 8]
+        sql: |
+          select area as "Area", value / 100 as "Undernourished" from marts.mart_food_security
+          where indicator = 'Undernourishment, % of people' and period_label = '2023-2025' and value is not null order by 2 desc
+        viz: {graph.dimensions: ["Area"], graph.metrics: ["Undernourished"], graph.x_axis.title_text: "", graph.y_axis.title_text: "",
+              graph.show_values: true, column_settings: {'["name","Undernourished"]': {number_style: percent, decimals: 0}},
+              series_settings: {Undernourished: {color: "#2370cd"}}}
+
+  # -------------------------------------------------------------------------------------------
+  - name: Checks on FAO's figures
+    description: Every consistency check run on the food balances and trade records. Each one passes or fails with a written cause.
+    parameters:
+      - {name: Check, slug: check, type: string/=, field: check_name, model: Checks}
+    cards:
+      - name: Checks run
+        display: scalar
+        layout: [0, 0, 8, 3]
+        sql: select count(*) as "Checks" from marts.mart_checks
+      - name: Passed
+        display: scalar
+        layout: [8, 0, 8, 3]
+        sql: select count(*) as "Checks" from marts.mart_checks where status = 'pass'
+      - name: Failed with a known cause
+        display: scalar
+        layout: [16, 0, 8, 3]
+        sql: select count(*) as "Checks" from marts.mart_checks where status = 'explained'
+      - name: Checks by kind
+        display: table
+        layout: [0, 3, 12, 9]
+        sql: |
+          select check_name as "Check", count(*) as "Run", count(*) filter (where status = 'pass') as "Passed",
+                 count(*) filter (where status = 'explained') as "Explained"
+          from marts.mart_checks group by 1 order by 2 desc
+      - name: Explained gaps by area
+        display: bar
+        layout: [12, 3, 12, 9]
+        sql: |
+          select area as "Area", case check_name when 'use_side_balances' then 'Uses exceed supply'
+                 when 'rice_imports_match_trade_records_as_paddy' then 'Rice against trade records'
+                 else 'Palm oil against trade records' end as "Check", count(*) as "Gaps" from marts.mart_checks
+          where status = 'explained' group by 1, 2 order by 1
+        viz:
+          graph.dimensions: ["Area", "Check"]
+          graph.metrics: ["Gaps"]
+          stackable.stack_type: stacked
+          graph.x_axis.title_text: ""
+          graph.y_axis.title_text: ""
+          series_settings:
+            Uses exceed supply: {color: "#2370cd"}
+            Rice against trade records: {color: "#f47230"}
+            Palm oil against trade records: {color: "#f2a600"}
+      - name: Every check that did not pass
+        source: model:Checks
+        display: table
+        layout: [0, 12, 24, 10]
+        query:
+          fields: ["@check_name", "@area", "@year", "@item", "@expected", "@actual", "@explanation"]
+          filter: ["!=", "@status", "pass"]
+          order-by: [[asc, "@area"], [asc, "@year"]]

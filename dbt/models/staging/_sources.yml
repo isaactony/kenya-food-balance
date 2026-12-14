@@ -1,0 +1,19 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: food_balances
+        description: FAOSTAT Food Balances (2010-), rows for Kenya, four neighbours and three regional totals.
+      - name: food_security
+        description: FAOSTAT Suite of Food Security Indicators, same areas.
+      - name: population
+        description: FAOSTAT annual population, same areas.
+      - name: consumer_prices
+        description: FAOSTAT consumer price indices, monthly, same areas.
+      - name: trade_matrix
+        description: FAOSTAT detailed trade matrix, rows where Kenya is the reporter or the partner.
+      - name: fao_documents
+        description: Download manifest with each bulk file's URL, size and SHA-256.
+      - name: _loads

@@ -1,0 +1,65 @@
+version: 2
+
+models:
+  - name: mart_food_balances
+    description: Every FAO commodity balance for Kenya, four neighbours and three regional totals, 2010 to 2024, in thousand tonnes, with import dependency and self-sufficiency.
+    data_tests:
+      - unique_combination: {columns: [area, item, year]}
+      - row_count_at_least: {minimum: 10000}
+      - expression_is_true: {expression: "import_dependency is null or import_dependency >= 0"}
+      - expression_is_true: {expression: "year between 2010 and 2024"}
+    columns:
+      - name: area
+        data_tests:
+          - accepted_values: {values: ['Kenya', 'Uganda', 'Tanzania', 'Ethiopia', 'Rwanda', 'Eastern Africa', 'Africa', 'World']}
+      - name: item
+        data_tests: [not_null]
+
+  - name: mart_calorie_sources
+    description: Calories and protein per person per day by food group, with the calories imported as a low and a high estimate.
+    data_tests:
+      - unique_combination: {columns: [area, year, group_name]}
+      - expression_is_true: {expression: "imported_kcal_low <= imported_kcal_high + 0.001"}
+      - expression_is_true: {expression: "imported_kcal_high <= kcal_per_person + 0.001"}
+
+  - name: mart_import_share
+    data_tests:
+      - unique_combination: {columns: [area, year]}
+      - row_count_at_least: {minimum: 120}
+      - expression_is_true: {expression: "import_share_low between 0 and 1 and import_share_high between 0 and 1"}
+
+  - name: mart_staples
+    data_tests:
+      - unique_combination: {columns: [item, year]}
+      - row_count_at_least: {minimum: 135}
+    columns:
+      - name: group_name
+        data_tests:
+          - accepted_values: {values: ['Wheat', 'Rice', 'Maize', 'Vegetable oils', 'Sugar', 'Pulses', 'Milk and dairy']}
+
+  - name: mart_food_security
+    data_tests:
+      - unique_combination: {columns: [area, indicator, period_label]}
+    columns:
+      - name: indicator
+        data_tests: [not_null]
+
+  - name: mart_food_prices
+    data_tests:
+      - unique_combination: {columns: [area, month]}
+      - expression_is_true: {expression: "food_index > 0"}
+
+  - name: mart_trade_partners
+    description: Kenya's imports of the main staples by supplying country and year, as Kenya reported them and as the suppliers reported them.
+    data_tests:
+      - unique_combination: {columns: [commodity_group, partner, year]}
+      - row_count_at_least: {minimum: 300}
+
+  - name: mart_checks
+    description: One row per check. Each passes, or fails with a cause in reference.known_source_issues.
+    data_tests:
+      - row_count_at_least: {minimum: 15000}
+    columns:
+      - name: status
+        data_tests:
+          - accepted_values: {values: ['pass', 'explained']}

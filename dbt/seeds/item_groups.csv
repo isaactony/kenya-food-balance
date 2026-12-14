@@ -1,0 +1,67 @@
+item,group_name,is_staple
+Wheat and products,Wheat,true
+Rice and products,Rice,true
+Maize and products,Maize,true
+Sorghum and products,Other cereals,false
+Millet and products,Other cereals,false
+Barley and products,Other cereals,false
+"Cereals, other",Other cereals,false
+Oats,Other cereals,false
+Rye and products,Other cereals,false
+Palm Oil,Vegetable oils,true
+Soyabean Oil,Vegetable oils,true
+Sunflowerseed Oil,Vegetable oils,true
+Rape and Mustard Oil,Vegetable oils,false
+Groundnut Oil,Vegetable oils,false
+Cottonseed Oil,Vegetable oils,false
+Coconut Oil,Vegetable oils,false
+Sesameseed Oil,Vegetable oils,false
+Maize Germ Oil,Vegetable oils,false
+Olive Oil,Vegetable oils,false
+Palmkernel Oil,Vegetable oils,false
+Ricebran Oil,Vegetable oils,false
+"Oilcrops Oil, Other",Vegetable oils,false
+Sugar (Raw Equivalent),Sugar,true
+Sugar non-centrifugal,Sugar,false
+"Sweeteners, Other",Sugar,false
+Honey,Sugar,false
+Potatoes and products,Roots and tubers,false
+Cassava and products,Roots and tubers,false
+Sweet potatoes,Roots and tubers,false
+"Roots, Other",Roots and tubers,false
+Beans,Pulses,true
+Peas,Pulses,false
+"Pulses, Other and products",Pulses,false
+Milk - Excluding Butter,Milk and dairy,true
+"Butter, Ghee",Milk and dairy,false
+Cream,Milk and dairy,false
+Bovine Meat,Meat and fish,false
+Mutton & Goat Meat,Meat and fish,false
+Poultry Meat,Meat and fish,false
+Pigmeat,Meat and fish,false
+"Meat, Other",Meat and fish,false
+"Offals, Edible",Meat and fish,false
+Eggs,Meat and fish,false
+Freshwater and Diadromous Fish,Meat and fish,false
+Demersal Fish,Meat and fish,false
+Pelagic Fish,Meat and fish,false
+"Marine Fish, Other",Meat and fish,false
+Bananas,Fruit and vegetables,false
+Plantains,Fruit and vegetables,false
+"Fruits, other",Fruit and vegetables,false
+"Vegetables, other",Fruit and vegetables,false
+Tomatoes and products,Fruit and vegetables,false
+Onions,Fruit and vegetables,false
+"Oranges, Mandarines",Fruit and vegetables,false
+Pineapples and products,Fruit and vegetables,false
+"Citrus, Other",Fruit and vegetables,false
+Apples and products,Fruit and vegetables,false
+Groundnuts,Oilseeds and nuts,false
+Rape and Mustardseed,Oilseeds and nuts,false
+Soyabeans,Oilseeds and nuts,false
+Sesame seed,Oilseeds and nuts,false
+Sunflower seed,Oilseeds and nuts,false
+Coconuts - Incl Copra,Oilseeds and nuts,false
+Nuts and products,Oilseeds and nuts,false
+Cottonseed,Oilseeds and nuts,false
+Sugar cane,Sugar,false

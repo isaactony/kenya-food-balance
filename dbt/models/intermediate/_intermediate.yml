@@ -1,0 +1,6 @@
+version: 2
+
+models:
+  - name: int_fbs__wide
+    data_tests:
+      - unique_combination: {columns: [area_code, item_code, year]}

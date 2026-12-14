@@ -1,0 +1,6 @@
+dataset,file,url,bytes,sha256
+CP,ConsumerPriceIndices_E_All_Data_(Normalized).zip,https://bulks-faostat.fao.org/production/ConsumerPriceIndices_E_All_Data_(Normalized).zip,2139735,93aeb871c7c698bd04336268e8eed482bd4961621dd5e070c7ba75b288b99ec3
+FBS,FoodBalanceSheets_E_All_Data_(Normalized).zip,https://bulks-faostat.fao.org/production/FoodBalanceSheets_E_All_Data_(Normalized).zip,64823154,0543004bacfcb0edef6637febb836a082828bf5016f86e3da735ff2734d2751a
+FS,Food_Security_Data_E_All_Data_(Normalized).zip,https://bulks-faostat.fao.org/production/Food_Security_Data_E_All_Data_(Normalized).zip,2199068,dc5b604debef710317979d563028b13daf2b8a0e1d5b6a9d2761c1001e114a9b
+OA,Population_E_All_Data_(Normalized).zip,https://bulks-faostat.fao.org/production/Population_E_All_Data_(Normalized).zip,1581544,e2781a554d4efb36f17999d031acc99f0a7d8bb25a1b4d55cc5d403ccfb6b694
+TM,Trade_DetailedTradeMatrix_E_All_Data_(Normalized).zip,https://bulks-faostat.fao.org/production/Trade_DetailedTradeMatrix_E_All_Data_(Normalized).zip,420650070,75b7ff8de04e7ae01f4b68150353cc0961fcbd5b0497c5f81338844345e348ec
